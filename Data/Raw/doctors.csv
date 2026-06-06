@@ -1,0 +1,101 @@
+doctor_id,doctor_name,specialization,hospital_id
+1,Benjamin Price,Cardiology,5
+2,Miss Jessica Martin DDS,Cardiology,6
+3,Laurie Flores,Cardiology,2
+4,Gregory Mack,General Medicine,16
+5,Nathan Wade,Pediatrics,18
+6,Edward Macdonald,Orthopedics,18
+7,Kristin Lewis,General Medicine,5
+8,Taylor Mcmillan,Pediatrics,12
+9,Jonathan Phillips,Pediatrics,14
+10,Abigail Taylor,Orthopedics,2
+11,Amanda Moreno,Orthopedics,5
+12,Terri Shepard,Orthopedics,18
+13,Tommy Butler,Orthopedics,7
+14,Steven Rodriguez,Pediatrics,10
+15,Justin Johnson,Orthopedics,17
+16,Kathryn Nelson,Orthopedics,10
+17,Gina Johnson MD,General Medicine,19
+18,Andrew Vargas,Pediatrics,1
+19,Steven Willis,Neurology,9
+20,David Price,Orthopedics,14
+21,Laura Ward,Neurology,10
+22,Taylor King,Cardiology,4
+23,Mr. Brandon Hampton III,Neurology,18
+24,Michael Shaffer,Cardiology,13
+25,Jenna Jacobs,General Medicine,4
+26,Christopher Smith,Cardiology,2
+27,Timothy Hughes,Cardiology,4
+28,Lawrence Medina,Pediatrics,7
+29,Rachel Phillips,General Medicine,13
+30,Gregory Jimenez,Pediatrics,16
+31,Daniel Barker,Cardiology,12
+32,Scott Riley,General Medicine,6
+33,Margaret Cortez,Cardiology,3
+34,Robert Ross,Orthopedics,19
+35,Billy Collins,General Medicine,9
+36,Margaret Campbell,Cardiology,2
+37,Matthew Chen,Neurology,1
+38,Robert King,General Medicine,14
+39,Taylor Johnson,Cardiology,20
+40,Ashley Cooper,Pediatrics,19
+41,Tyler Rivera,Pediatrics,20
+42,Justin White,Orthopedics,3
+43,Mrs. Angela Park MD,Orthopedics,16
+44,Deborah Underwood,Neurology,12
+45,Paula Myers,Neurology,4
+46,Allison Hamilton DDS,Cardiology,19
+47,Monique Duncan,Pediatrics,11
+48,Amy Wolfe,General Medicine,17
+49,Laura Reed,Orthopedics,17
+50,Sarah Mercado,Pediatrics,5
+51,Meredith Marsh,Orthopedics,4
+52,Ashley Howard,Pediatrics,1
+53,Sarah Gutierrez,Orthopedics,12
+54,Hannah Bush,Orthopedics,9
+55,Amy Short,General Medicine,11
+56,Heather Lee,Cardiology,14
+57,Janice Conner,General Medicine,16
+58,Kevin Marks,Cardiology,10
+59,Stephen Sanders,Neurology,13
+60,Rita Moore,Pediatrics,5
+61,Cody Henderson,Pediatrics,16
+62,Dustin King,Orthopedics,8
+63,Tiffany Thomas,Pediatrics,12
+64,Jasmine Bennett,Cardiology,3
+65,Judy Sanchez,Pediatrics,7
+66,Barbara Anderson,Cardiology,6
+67,Juan Weiss,Pediatrics,2
+68,Ashley Cook,Cardiology,1
+69,Clifford Holmes,General Medicine,9
+70,Tim Owen,Orthopedics,15
+71,Carolyn Rodriguez,Neurology,13
+72,Shelby Richardson,Neurology,14
+73,Kim Sandoval,Orthopedics,10
+74,Shirley Meyer,Orthopedics,5
+75,Brandon Burton,Cardiology,5
+76,Erik Johnston,General Medicine,8
+77,Sarah Gallegos,General Medicine,18
+78,William Miller,Pediatrics,9
+79,Christine Garcia,Neurology,6
+80,Michael Orozco,Neurology,6
+81,Crystal Jackson,Cardiology,15
+82,Paula Hill,Cardiology,12
+83,Miguel Castillo,Cardiology,2
+84,Paula Collins,General Medicine,9
+85,Chelsea Sanchez,Pediatrics,9
+86,Michael Brooks,General Medicine,14
+87,Richard Kirby,Neurology,13
+88,Angela Kaiser,Orthopedics,15
+89,Dr. Patrick Dennis IV,Cardiology,3
+90,Paul Reeves,Cardiology,7
+91,Eric Perkins Jr.,General Medicine,18
+92,Stephanie Cantrell,General Medicine,20
+93,Maureen Smith,Cardiology,2
+94,Jill Williams,Pediatrics,17
+95,Amanda Flores,Neurology,14
+96,Erin Le,General Medicine,9
+97,Monica Dunlap,Pediatrics,2
+98,Evelyn Bryant,Pediatrics,10
+99,Robin Ibarra,Neurology,2
+100,Adam Harrell,Orthopedics,4

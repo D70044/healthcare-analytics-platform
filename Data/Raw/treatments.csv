@@ -1,0 +1,3001 @@
+treatment_id,patient_id,diagnosis,treatment_type,treatment_date
+1,802,Diabetes,Routine Checkup,2025-12-03
+2,30,Flu,Surgery,2025-12-16
+3,796,Asthma,Surgery,2026-04-07
+4,169,Flu,Therapy,2026-05-24
+5,582,Asthma,Surgery,2025-12-18
+6,241,Diabetes,Therapy,2026-05-26
+7,496,Heart Disease,Therapy,2025-09-06
+8,900,Heart Disease,Medication,2025-11-12
+9,648,Flu,Therapy,2025-11-12
+10,322,COVID-19,Therapy,2026-02-12
+11,620,COVID-19,Medication,2025-11-19
+12,58,Asthma,Therapy,2025-06-15
+13,47,Asthma,Surgery,2026-01-01
+14,901,Flu,Surgery,2025-12-30
+15,704,COVID-19,Routine Checkup,2025-10-22
+16,86,Diabetes,Routine Checkup,2025-12-23
+17,47,COVID-19,Surgery,2025-11-16
+18,94,COVID-19,Routine Checkup,2025-12-01
+19,700,Heart Disease,Surgery,2025-08-21
+20,881,COVID-19,Routine Checkup,2025-11-01
+21,481,Asthma,Medication,2025-08-16
+22,977,Flu,Routine Checkup,2026-01-02
+23,189,COVID-19,Medication,2026-04-06
+24,350,Hypertension,Medication,2025-09-06
+25,133,Heart Disease,Surgery,2025-08-24
+26,246,Hypertension,Medication,2026-02-20
+27,803,Heart Disease,Surgery,2026-01-23
+28,105,COVID-19,Medication,2025-08-16
+29,883,Diabetes,Medication,2025-12-06
+30,783,Diabetes,Surgery,2025-12-14
+31,410,Hypertension,Routine Checkup,2026-05-08
+32,128,Flu,Medication,2026-01-11
+33,784,Hypertension,Surgery,2026-02-28
+34,213,Flu,Surgery,2025-12-12
+35,411,COVID-19,Therapy,2026-01-01
+36,952,Diabetes,Therapy,2025-08-29
+37,489,Heart Disease,Medication,2026-04-05
+38,618,Heart Disease,Medication,2026-04-19
+39,990,Heart Disease,Surgery,2026-02-18
+40,817,COVID-19,Surgery,2026-04-06
+41,264,Asthma,Surgery,2025-08-20
+42,120,COVID-19,Medication,2025-12-10
+43,973,Diabetes,Surgery,2025-07-17
+44,144,Diabetes,Medication,2025-08-23
+45,19,Asthma,Surgery,2025-09-15
+46,92,Diabetes,Routine Checkup,2026-04-16
+47,370,Flu,Routine Checkup,2026-05-21
+48,699,Asthma,Surgery,2025-12-07
+49,394,Hypertension,Routine Checkup,2025-11-21
+50,207,Hypertension,Medication,2026-04-14
+51,518,Flu,Therapy,2025-06-20
+52,355,Flu,Surgery,2025-09-21
+53,357,Flu,Surgery,2025-12-20
+54,213,Diabetes,Medication,2025-06-08
+55,110,Flu,Routine Checkup,2026-02-18
+56,105,Hypertension,Medication,2025-06-06
+57,394,Hypertension,Routine Checkup,2025-08-22
+58,567,Diabetes,Therapy,2026-03-21
+59,9,Flu,Medication,2025-06-01
+60,906,Asthma,Medication,2025-10-30
+61,746,Hypertension,Therapy,2025-08-19
+62,84,Asthma,Therapy,2025-06-27
+63,246,Asthma,Medication,2026-03-31
+64,982,Asthma,Medication,2026-05-07
+65,492,Heart Disease,Medication,2025-11-16
+66,349,Heart Disease,Therapy,2026-04-09
+67,26,COVID-19,Therapy,2025-10-12
+68,780,Diabetes,Surgery,2026-01-17
+69,409,Diabetes,Routine Checkup,2025-06-15
+70,942,Heart Disease,Surgery,2025-07-22
+71,18,COVID-19,Therapy,2025-09-05
+72,418,Heart Disease,Routine Checkup,2026-05-28
+73,388,COVID-19,Routine Checkup,2025-10-12
+74,734,COVID-19,Surgery,2026-02-20
+75,416,COVID-19,Medication,2026-03-15
+76,344,Diabetes,Surgery,2025-10-11
+77,664,Diabetes,Routine Checkup,2025-10-09
+78,978,Flu,Therapy,2026-01-11
+79,861,Flu,Surgery,2025-10-23
+80,661,Flu,Routine Checkup,2025-12-02
+81,772,Asthma,Routine Checkup,2025-11-14
+82,434,Heart Disease,Therapy,2025-07-23
+83,897,Hypertension,Routine Checkup,2025-10-12
+84,813,Hypertension,Surgery,2026-03-05
+85,131,COVID-19,Therapy,2025-12-07
+86,438,Asthma,Surgery,2026-03-18
+87,868,Hypertension,Surgery,2025-09-13
+88,166,Diabetes,Medication,2025-09-06
+89,713,Asthma,Surgery,2025-09-14
+90,430,Asthma,Medication,2025-07-28
+91,669,Diabetes,Therapy,2025-10-18
+92,515,Hypertension,Surgery,2026-03-18
+93,264,Diabetes,Therapy,2026-02-05
+94,413,Asthma,Surgery,2025-08-13
+95,662,Hypertension,Surgery,2025-10-08
+96,77,Heart Disease,Routine Checkup,2025-11-15
+97,232,Asthma,Medication,2026-01-03
+98,171,Flu,Medication,2025-09-21
+99,911,Asthma,Therapy,2025-06-19
+100,370,Diabetes,Surgery,2025-06-27
+101,9,Asthma,Medication,2025-11-07
+102,1,Heart Disease,Surgery,2026-04-05
+103,912,Flu,Therapy,2025-10-30
+104,642,Flu,Medication,2025-07-11
+105,163,COVID-19,Routine Checkup,2026-01-01
+106,877,Flu,Routine Checkup,2025-08-09
+107,171,COVID-19,Medication,2026-05-31
+108,940,Diabetes,Therapy,2026-03-28
+109,106,Heart Disease,Routine Checkup,2025-06-13
+110,613,Hypertension,Surgery,2026-04-11
+111,864,Hypertension,Surgery,2025-08-23
+112,302,Heart Disease,Therapy,2025-09-21
+113,978,Hypertension,Surgery,2025-07-03
+114,354,COVID-19,Therapy,2026-01-22
+115,700,COVID-19,Surgery,2025-08-18
+116,883,Diabetes,Surgery,2026-01-21
+117,384,Asthma,Surgery,2025-07-04
+118,112,Hypertension,Medication,2025-06-06
+119,263,Flu,Routine Checkup,2025-08-06
+120,716,Heart Disease,Routine Checkup,2025-08-01
+121,780,Diabetes,Therapy,2026-02-06
+122,329,COVID-19,Medication,2026-02-06
+123,278,Diabetes,Routine Checkup,2026-01-26
+124,793,Diabetes,Routine Checkup,2026-02-14
+125,666,COVID-19,Routine Checkup,2025-10-09
+126,464,Diabetes,Medication,2025-11-12
+127,686,Diabetes,Surgery,2025-12-11
+128,854,COVID-19,Medication,2026-02-19
+129,906,Asthma,Therapy,2025-06-16
+130,656,Heart Disease,Surgery,2025-06-11
+131,405,Heart Disease,Routine Checkup,2026-01-28
+132,726,Hypertension,Therapy,2026-02-17
+133,946,Hypertension,Routine Checkup,2025-08-16
+134,694,Asthma,Routine Checkup,2026-04-01
+135,756,Asthma,Routine Checkup,2025-07-19
+136,88,Heart Disease,Surgery,2026-03-02
+137,269,Diabetes,Therapy,2025-06-03
+138,396,Diabetes,Surgery,2025-10-17
+139,499,Flu,Therapy,2025-09-28
+140,185,Flu,Routine Checkup,2026-02-15
+141,372,COVID-19,Surgery,2026-04-13
+142,689,Diabetes,Routine Checkup,2025-10-17
+143,281,Asthma,Surgery,2025-12-03
+144,838,Asthma,Routine Checkup,2026-03-14
+145,39,COVID-19,Therapy,2026-03-28
+146,12,Flu,Medication,2025-11-08
+147,6,Heart Disease,Routine Checkup,2026-03-29
+148,555,Hypertension,Surgery,2025-11-26
+149,863,Heart Disease,Surgery,2025-12-14
+150,993,Flu,Routine Checkup,2026-05-27
+151,534,COVID-19,Therapy,2025-09-18
+152,49,Heart Disease,Surgery,2026-03-05
+153,432,COVID-19,Medication,2025-12-12
+154,5,Hypertension,Therapy,2025-06-03
+155,256,Diabetes,Routine Checkup,2026-05-24
+156,664,Heart Disease,Medication,2025-11-16
+157,36,Diabetes,Routine Checkup,2026-01-07
+158,435,Flu,Surgery,2026-01-30
+159,213,Asthma,Therapy,2025-06-09
+160,259,COVID-19,Surgery,2025-11-10
+161,628,Flu,Medication,2026-04-28
+162,47,Asthma,Surgery,2025-10-25
+163,853,Flu,Surgery,2025-09-11
+164,882,Flu,Medication,2026-04-20
+165,715,COVID-19,Surgery,2025-12-14
+166,67,Asthma,Therapy,2025-07-30
+167,251,COVID-19,Routine Checkup,2025-09-07
+168,772,Asthma,Surgery,2025-06-01
+169,141,Diabetes,Therapy,2025-09-30
+170,238,Heart Disease,Surgery,2025-12-01
+171,73,Asthma,Routine Checkup,2026-05-19
+172,474,Heart Disease,Therapy,2026-04-10
+173,65,Hypertension,Routine Checkup,2025-07-05
+174,876,Diabetes,Therapy,2025-08-23
+175,365,Asthma,Medication,2026-03-08
+176,930,Heart Disease,Routine Checkup,2026-01-11
+177,579,Flu,Therapy,2026-03-08
+178,855,Flu,Routine Checkup,2026-03-04
+179,271,Hypertension,Routine Checkup,2025-11-08
+180,453,COVID-19,Therapy,2026-01-09
+181,2,Diabetes,Routine Checkup,2025-07-10
+182,914,Flu,Therapy,2025-11-02
+183,121,Hypertension,Surgery,2026-02-23
+184,572,Asthma,Medication,2026-02-23
+185,196,Asthma,Therapy,2026-03-09
+186,738,Diabetes,Therapy,2025-06-13
+187,197,Flu,Medication,2025-09-13
+188,334,Hypertension,Surgery,2025-08-29
+189,164,Asthma,Therapy,2025-11-05
+190,745,Diabetes,Medication,2026-03-10
+191,919,Hypertension,Routine Checkup,2026-04-27
+192,852,Diabetes,Surgery,2025-12-31
+193,680,COVID-19,Routine Checkup,2025-11-24
+194,787,Diabetes,Surgery,2026-02-03
+195,751,Diabetes,Surgery,2025-10-07
+196,909,Flu,Therapy,2025-10-30
+197,790,Heart Disease,Routine Checkup,2026-02-05
+198,226,Asthma,Therapy,2025-12-26
+199,686,Diabetes,Therapy,2025-09-26
+200,186,Diabetes,Routine Checkup,2026-04-26
+201,281,Flu,Routine Checkup,2025-07-14
+202,587,Hypertension,Medication,2025-12-03
+203,627,Heart Disease,Surgery,2025-07-12
+204,313,Diabetes,Medication,2025-07-16
+205,19,Asthma,Medication,2026-05-09
+206,278,Diabetes,Medication,2025-06-10
+207,36,Diabetes,Therapy,2025-08-19
+208,543,Flu,Medication,2026-03-23
+209,742,Hypertension,Therapy,2026-02-24
+210,310,Hypertension,Routine Checkup,2026-02-06
+211,863,Asthma,Surgery,2026-05-16
+212,763,COVID-19,Surgery,2026-05-29
+213,919,Hypertension,Routine Checkup,2026-05-10
+214,813,Heart Disease,Medication,2026-04-13
+215,737,COVID-19,Medication,2025-10-21
+216,966,Hypertension,Therapy,2026-02-12
+217,21,Flu,Routine Checkup,2025-09-27
+218,440,COVID-19,Routine Checkup,2025-10-24
+219,306,Diabetes,Surgery,2025-09-13
+220,442,Flu,Routine Checkup,2026-04-15
+221,765,Asthma,Surgery,2025-08-11
+222,448,Diabetes,Medication,2025-06-17
+223,286,Flu,Surgery,2026-02-02
+224,519,Asthma,Surgery,2025-09-18
+225,263,Flu,Surgery,2025-07-24
+226,232,Diabetes,Routine Checkup,2025-07-16
+227,605,Asthma,Routine Checkup,2026-03-11
+228,614,Asthma,Surgery,2026-01-06
+229,29,Flu,Medication,2025-08-02
+230,896,Flu,Medication,2026-04-26
+231,24,Diabetes,Therapy,2025-06-02
+232,394,Flu,Therapy,2025-06-27
+233,450,Heart Disease,Medication,2025-06-17
+234,818,Asthma,Therapy,2026-01-05
+235,655,Hypertension,Therapy,2025-08-30
+236,773,COVID-19,Therapy,2026-02-05
+237,104,Flu,Surgery,2026-02-04
+238,722,Diabetes,Routine Checkup,2025-06-13
+239,993,Flu,Routine Checkup,2025-06-12
+240,560,Diabetes,Surgery,2025-08-08
+241,902,Diabetes,Surgery,2025-07-16
+242,824,Diabetes,Therapy,2026-05-23
+243,549,Asthma,Routine Checkup,2026-02-01
+244,296,Flu,Routine Checkup,2026-02-23
+245,807,Asthma,Routine Checkup,2026-05-27
+246,974,Hypertension,Therapy,2026-04-21
+247,703,Hypertension,Routine Checkup,2026-01-25
+248,460,Heart Disease,Routine Checkup,2025-12-14
+249,19,COVID-19,Medication,2025-09-30
+250,941,Heart Disease,Medication,2025-08-26
+251,613,Diabetes,Therapy,2025-11-13
+252,379,Heart Disease,Surgery,2025-06-20
+253,710,Asthma,Therapy,2026-05-11
+254,491,COVID-19,Medication,2025-12-26
+255,630,Diabetes,Medication,2026-04-12
+256,575,Asthma,Routine Checkup,2025-10-14
+257,380,Hypertension,Therapy,2025-08-02
+258,959,Hypertension,Medication,2026-01-13
+259,750,Diabetes,Medication,2025-06-04
+260,299,Diabetes,Routine Checkup,2025-08-16
+261,127,Hypertension,Surgery,2026-02-08
+262,781,Asthma,Therapy,2025-10-11
+263,93,Heart Disease,Therapy,2026-03-17
+264,416,Heart Disease,Medication,2026-05-27
+265,124,Asthma,Therapy,2025-07-04
+266,174,Flu,Therapy,2026-05-07
+267,246,Diabetes,Medication,2026-01-28
+268,215,Hypertension,Surgery,2025-10-06
+269,497,Hypertension,Routine Checkup,2025-06-09
+270,827,Diabetes,Medication,2025-10-22
+271,920,Flu,Therapy,2025-08-21
+272,400,COVID-19,Therapy,2025-08-15
+273,23,Hypertension,Routine Checkup,2026-05-04
+274,511,Diabetes,Routine Checkup,2025-12-16
+275,715,Asthma,Surgery,2025-07-02
+276,97,Heart Disease,Routine Checkup,2025-10-14
+277,443,Diabetes,Medication,2026-02-11
+278,485,COVID-19,Medication,2025-12-29
+279,521,Asthma,Routine Checkup,2026-01-16
+280,731,Hypertension,Medication,2025-12-14
+281,277,Asthma,Surgery,2026-01-25
+282,501,Asthma,Medication,2025-09-02
+283,985,COVID-19,Therapy,2025-12-11
+284,868,Hypertension,Surgery,2025-08-01
+285,763,Asthma,Surgery,2026-05-20
+286,952,Heart Disease,Routine Checkup,2025-07-05
+287,356,Heart Disease,Routine Checkup,2025-08-25
+288,571,Diabetes,Medication,2025-12-07
+289,692,Asthma,Surgery,2026-05-23
+290,453,COVID-19,Surgery,2025-12-16
+291,564,Flu,Therapy,2025-08-04
+292,701,Flu,Therapy,2025-10-19
+293,952,Asthma,Routine Checkup,2025-12-16
+294,2,Diabetes,Therapy,2025-06-18
+295,764,Asthma,Therapy,2025-12-19
+296,306,Heart Disease,Routine Checkup,2026-04-10
+297,306,Hypertension,Routine Checkup,2026-02-02
+298,767,Asthma,Therapy,2025-11-24
+299,174,Diabetes,Routine Checkup,2025-12-02
+300,28,Flu,Routine Checkup,2025-09-18
+301,303,Heart Disease,Surgery,2026-01-16
+302,238,Flu,Routine Checkup,2026-04-25
+303,741,Flu,Medication,2025-09-04
+304,523,COVID-19,Routine Checkup,2026-01-11
+305,271,COVID-19,Routine Checkup,2025-07-09
+306,941,Heart Disease,Routine Checkup,2025-10-21
+307,423,Heart Disease,Surgery,2026-05-29
+308,436,COVID-19,Medication,2025-09-07
+309,830,Asthma,Medication,2026-04-22
+310,787,Flu,Therapy,2025-07-03
+311,512,Flu,Routine Checkup,2026-05-15
+312,697,Heart Disease,Therapy,2025-10-06
+313,587,Heart Disease,Medication,2025-08-10
+314,621,Diabetes,Routine Checkup,2026-04-10
+315,632,Flu,Medication,2026-03-24
+316,991,Heart Disease,Surgery,2025-06-12
+317,510,Hypertension,Routine Checkup,2025-10-27
+318,858,Heart Disease,Surgery,2025-09-07
+319,524,Heart Disease,Routine Checkup,2025-07-28
+320,38,Heart Disease,Therapy,2025-07-16
+321,5,Asthma,Medication,2025-10-10
+322,448,COVID-19,Surgery,2025-06-13
+323,116,Heart Disease,Routine Checkup,2026-03-02
+324,353,Flu,Surgery,2026-01-30
+325,374,Diabetes,Surgery,2026-03-06
+326,145,Asthma,Medication,2026-04-22
+327,56,COVID-19,Therapy,2026-01-08
+328,64,Asthma,Routine Checkup,2025-09-25
+329,341,COVID-19,Medication,2026-05-27
+330,267,Hypertension,Therapy,2025-07-18
+331,561,Diabetes,Medication,2025-08-20
+332,856,Diabetes,Medication,2025-10-01
+333,271,Flu,Medication,2025-12-20
+334,827,Flu,Routine Checkup,2026-05-14
+335,733,Diabetes,Medication,2025-11-23
+336,868,COVID-19,Routine Checkup,2025-07-08
+337,697,COVID-19,Surgery,2026-05-18
+338,366,Heart Disease,Routine Checkup,2026-01-18
+339,915,Flu,Surgery,2026-02-24
+340,213,Diabetes,Medication,2025-08-08
+341,853,COVID-19,Routine Checkup,2026-02-05
+342,297,Diabetes,Surgery,2025-08-21
+343,185,Hypertension,Medication,2025-09-06
+344,937,Heart Disease,Routine Checkup,2025-08-25
+345,113,Diabetes,Therapy,2025-11-13
+346,217,Flu,Surgery,2025-12-23
+347,493,Diabetes,Therapy,2025-07-12
+348,321,Heart Disease,Surgery,2026-05-26
+349,529,Asthma,Medication,2025-07-29
+350,593,Hypertension,Medication,2025-10-25
+351,100,Diabetes,Medication,2025-12-12
+352,742,Diabetes,Therapy,2026-04-13
+353,769,Flu,Routine Checkup,2026-03-22
+354,335,Hypertension,Medication,2026-01-16
+355,482,Diabetes,Medication,2026-04-05
+356,815,Asthma,Surgery,2025-07-24
+357,145,Asthma,Surgery,2026-02-25
+358,557,Hypertension,Routine Checkup,2025-11-01
+359,862,COVID-19,Surgery,2025-10-20
+360,979,Heart Disease,Therapy,2025-08-03
+361,115,Hypertension,Medication,2026-02-09
+362,477,Asthma,Medication,2025-12-06
+363,358,COVID-19,Medication,2025-10-23
+364,897,Diabetes,Routine Checkup,2025-09-24
+365,1,Flu,Medication,2025-09-16
+366,78,Diabetes,Surgery,2025-09-26
+367,238,COVID-19,Surgery,2025-06-21
+368,769,Diabetes,Surgery,2026-05-07
+369,458,Diabetes,Therapy,2026-02-25
+370,465,Heart Disease,Routine Checkup,2026-03-13
+371,883,Asthma,Medication,2025-12-11
+372,513,Asthma,Routine Checkup,2025-10-12
+373,807,COVID-19,Therapy,2025-06-26
+374,360,Asthma,Surgery,2025-10-28
+375,851,Diabetes,Medication,2025-09-09
+376,335,Flu,Therapy,2026-05-09
+377,567,Hypertension,Routine Checkup,2025-07-07
+378,660,Diabetes,Medication,2025-08-13
+379,172,COVID-19,Surgery,2025-10-27
+380,432,Flu,Therapy,2025-07-10
+381,457,Flu,Medication,2026-03-07
+382,940,Heart Disease,Medication,2025-11-25
+383,257,COVID-19,Therapy,2026-05-19
+384,403,Asthma,Medication,2026-04-22
+385,226,Hypertension,Routine Checkup,2025-10-18
+386,588,Hypertension,Routine Checkup,2025-11-20
+387,942,Diabetes,Medication,2026-02-28
+388,346,Flu,Routine Checkup,2025-10-26
+389,931,Asthma,Therapy,2026-01-24
+390,2,Flu,Surgery,2026-02-02
+391,271,Hypertension,Therapy,2026-04-04
+392,525,Heart Disease,Therapy,2025-07-18
+393,778,Hypertension,Medication,2025-09-04
+394,758,Hypertension,Medication,2025-11-07
+395,171,Heart Disease,Routine Checkup,2025-11-23
+396,965,Hypertension,Surgery,2025-12-20
+397,541,Hypertension,Medication,2025-09-07
+398,339,COVID-19,Surgery,2026-01-29
+399,904,Asthma,Routine Checkup,2026-03-20
+400,862,Heart Disease,Surgery,2025-09-20
+401,402,COVID-19,Medication,2026-04-22
+402,604,Asthma,Routine Checkup,2025-06-16
+403,27,Flu,Surgery,2025-11-23
+404,573,COVID-19,Surgery,2026-04-22
+405,505,Asthma,Routine Checkup,2025-08-06
+406,108,Heart Disease,Therapy,2025-10-18
+407,847,Heart Disease,Routine Checkup,2025-07-12
+408,755,Diabetes,Medication,2025-07-02
+409,949,COVID-19,Surgery,2026-02-13
+410,515,COVID-19,Routine Checkup,2025-09-02
+411,809,Asthma,Surgery,2025-07-20
+412,825,Hypertension,Routine Checkup,2025-12-12
+413,692,Flu,Therapy,2025-10-10
+414,104,Heart Disease,Surgery,2025-12-31
+415,361,Hypertension,Surgery,2025-08-30
+416,157,Hypertension,Routine Checkup,2025-06-04
+417,533,Flu,Therapy,2025-06-03
+418,426,Diabetes,Medication,2026-03-14
+419,725,Asthma,Therapy,2025-10-14
+420,531,Hypertension,Routine Checkup,2025-06-14
+421,464,Flu,Routine Checkup,2025-06-09
+422,993,Asthma,Medication,2025-12-04
+423,332,Hypertension,Surgery,2026-01-14
+424,73,Flu,Therapy,2025-06-09
+425,456,COVID-19,Therapy,2026-03-17
+426,5,Asthma,Routine Checkup,2025-08-16
+427,693,Hypertension,Medication,2026-05-08
+428,896,Flu,Medication,2026-01-08
+429,797,Asthma,Medication,2025-11-09
+430,928,Asthma,Routine Checkup,2025-07-13
+431,175,Heart Disease,Routine Checkup,2026-02-01
+432,551,Flu,Medication,2025-11-08
+433,267,Heart Disease,Surgery,2026-01-16
+434,710,Flu,Routine Checkup,2026-05-04
+435,633,Heart Disease,Routine Checkup,2026-01-14
+436,938,Diabetes,Medication,2026-02-23
+437,794,Asthma,Surgery,2025-07-27
+438,502,Heart Disease,Therapy,2025-09-04
+439,373,Diabetes,Surgery,2025-11-16
+440,484,Hypertension,Surgery,2026-01-27
+441,34,Asthma,Therapy,2025-08-15
+442,628,Heart Disease,Therapy,2026-03-15
+443,537,Hypertension,Medication,2025-09-05
+444,178,Hypertension,Medication,2026-01-23
+445,280,Diabetes,Surgery,2026-03-04
+446,608,Heart Disease,Therapy,2025-07-16
+447,952,Diabetes,Routine Checkup,2026-05-17
+448,740,COVID-19,Routine Checkup,2026-05-18
+449,816,Hypertension,Therapy,2026-03-08
+450,569,COVID-19,Routine Checkup,2025-08-07
+451,130,Heart Disease,Routine Checkup,2026-04-05
+452,813,Diabetes,Routine Checkup,2025-12-21
+453,886,COVID-19,Therapy,2026-04-05
+454,347,Heart Disease,Routine Checkup,2026-04-18
+455,852,Heart Disease,Routine Checkup,2025-12-04
+456,422,Hypertension,Surgery,2026-05-26
+457,246,Flu,Routine Checkup,2026-02-19
+458,27,Flu,Routine Checkup,2026-05-20
+459,171,Flu,Therapy,2025-10-09
+460,990,Asthma,Therapy,2026-01-05
+461,684,Hypertension,Routine Checkup,2025-12-31
+462,401,Heart Disease,Routine Checkup,2026-05-22
+463,106,Diabetes,Medication,2026-02-05
+464,106,Hypertension,Surgery,2026-02-23
+465,298,COVID-19,Medication,2025-08-29
+466,539,Hypertension,Surgery,2025-07-16
+467,932,Hypertension,Surgery,2025-07-18
+468,826,Heart Disease,Surgery,2025-06-11
+469,932,Hypertension,Therapy,2025-10-28
+470,912,Hypertension,Medication,2025-08-11
+471,211,Asthma,Medication,2026-01-07
+472,616,Diabetes,Therapy,2025-11-22
+473,418,COVID-19,Therapy,2026-03-01
+474,48,Hypertension,Medication,2025-07-18
+475,110,Asthma,Routine Checkup,2026-04-12
+476,78,COVID-19,Surgery,2025-06-29
+477,900,Hypertension,Therapy,2025-09-01
+478,825,Diabetes,Surgery,2026-04-09
+479,16,COVID-19,Medication,2025-11-03
+480,828,COVID-19,Therapy,2026-01-13
+481,708,Diabetes,Surgery,2025-06-05
+482,979,COVID-19,Surgery,2026-04-11
+483,314,Asthma,Therapy,2025-09-16
+484,458,Hypertension,Medication,2025-08-22
+485,894,Heart Disease,Medication,2026-04-01
+486,865,Heart Disease,Surgery,2025-08-31
+487,694,Flu,Surgery,2026-04-22
+488,271,Hypertension,Routine Checkup,2026-03-21
+489,903,Heart Disease,Surgery,2025-06-25
+490,142,Diabetes,Therapy,2025-11-26
+491,774,Flu,Routine Checkup,2026-04-14
+492,776,Heart Disease,Therapy,2025-12-22
+493,450,Hypertension,Therapy,2025-11-01
+494,222,Hypertension,Routine Checkup,2026-01-20
+495,374,Hypertension,Routine Checkup,2025-12-20
+496,695,Hypertension,Medication,2026-04-15
+497,920,Heart Disease,Surgery,2025-08-07
+498,784,Diabetes,Routine Checkup,2025-06-24
+499,414,COVID-19,Surgery,2026-05-19
+500,232,Diabetes,Therapy,2026-01-30
+501,856,COVID-19,Therapy,2025-09-26
+502,274,Heart Disease,Medication,2025-10-02
+503,66,COVID-19,Routine Checkup,2025-06-18
+504,806,Hypertension,Routine Checkup,2025-12-31
+505,120,Flu,Medication,2026-01-25
+506,358,Hypertension,Surgery,2025-08-15
+507,779,Hypertension,Therapy,2025-10-25
+508,888,Asthma,Surgery,2026-03-11
+509,630,COVID-19,Routine Checkup,2025-11-30
+510,417,Asthma,Routine Checkup,2026-02-28
+511,616,Flu,Routine Checkup,2026-01-11
+512,522,Asthma,Surgery,2026-04-12
+513,148,Hypertension,Therapy,2025-07-03
+514,143,Flu,Therapy,2026-01-24
+515,49,Flu,Routine Checkup,2026-04-14
+516,140,Asthma,Medication,2025-08-02
+517,659,Flu,Therapy,2026-01-14
+518,582,Diabetes,Therapy,2025-09-01
+519,169,COVID-19,Medication,2026-04-09
+520,394,Heart Disease,Medication,2025-08-09
+521,128,Heart Disease,Therapy,2025-10-08
+522,173,Diabetes,Surgery,2025-12-19
+523,559,Diabetes,Surgery,2026-01-19
+524,128,Heart Disease,Medication,2026-01-14
+525,938,Asthma,Routine Checkup,2025-10-30
+526,121,Asthma,Routine Checkup,2025-12-09
+527,364,Flu,Routine Checkup,2026-05-08
+528,288,COVID-19,Routine Checkup,2025-08-20
+529,73,Heart Disease,Routine Checkup,2025-09-10
+530,564,Diabetes,Therapy,2026-04-16
+531,469,Hypertension,Routine Checkup,2026-03-18
+532,869,Diabetes,Routine Checkup,2025-11-11
+533,390,Hypertension,Surgery,2026-04-23
+534,440,Flu,Medication,2025-10-09
+535,306,Asthma,Routine Checkup,2025-10-24
+536,773,Heart Disease,Medication,2025-10-07
+537,901,Diabetes,Therapy,2026-05-10
+538,352,Asthma,Therapy,2025-08-29
+539,938,Hypertension,Surgery,2025-10-21
+540,248,Heart Disease,Medication,2025-08-16
+541,578,COVID-19,Surgery,2025-06-14
+542,393,Flu,Routine Checkup,2025-11-18
+543,961,Hypertension,Routine Checkup,2025-08-09
+544,43,COVID-19,Therapy,2025-11-20
+545,194,Heart Disease,Surgery,2025-09-18
+546,268,Hypertension,Medication,2026-04-09
+547,872,Diabetes,Routine Checkup,2026-03-02
+548,861,Asthma,Therapy,2026-02-14
+549,137,Asthma,Surgery,2025-09-18
+550,218,Flu,Routine Checkup,2026-05-30
+551,619,Hypertension,Surgery,2026-04-22
+552,981,COVID-19,Medication,2026-04-30
+553,187,COVID-19,Medication,2025-12-20
+554,677,Asthma,Surgery,2025-08-18
+555,639,Asthma,Medication,2026-01-13
+556,133,Hypertension,Medication,2025-10-05
+557,996,COVID-19,Surgery,2025-06-10
+558,347,Heart Disease,Routine Checkup,2025-09-30
+559,152,Hypertension,Medication,2025-07-30
+560,833,Flu,Surgery,2025-09-19
+561,669,Flu,Therapy,2026-03-19
+562,48,Asthma,Routine Checkup,2025-08-10
+563,186,Heart Disease,Surgery,2025-10-08
+564,918,Flu,Therapy,2026-05-08
+565,566,Heart Disease,Therapy,2025-10-07
+566,125,Diabetes,Surgery,2025-09-18
+567,699,Heart Disease,Therapy,2025-09-27
+568,258,Heart Disease,Medication,2025-12-06
+569,419,Heart Disease,Medication,2026-01-17
+570,717,Asthma,Routine Checkup,2025-11-08
+571,424,Diabetes,Medication,2025-07-22
+572,440,Heart Disease,Therapy,2025-11-07
+573,833,Asthma,Medication,2025-07-19
+574,652,Asthma,Therapy,2026-04-21
+575,553,Diabetes,Surgery,2026-05-10
+576,50,Diabetes,Routine Checkup,2026-02-23
+577,420,Asthma,Medication,2026-05-22
+578,150,Flu,Medication,2025-10-01
+579,108,Asthma,Routine Checkup,2025-08-15
+580,942,Heart Disease,Surgery,2025-09-16
+581,476,Flu,Medication,2026-05-13
+582,407,Flu,Routine Checkup,2025-09-22
+583,789,Diabetes,Surgery,2025-06-25
+584,552,Flu,Surgery,2025-12-27
+585,73,Flu,Therapy,2026-02-26
+586,781,Asthma,Surgery,2025-06-29
+587,754,Heart Disease,Therapy,2025-09-25
+588,313,Diabetes,Therapy,2026-02-27
+589,447,Asthma,Medication,2025-09-17
+590,822,COVID-19,Therapy,2025-12-04
+591,433,Hypertension,Routine Checkup,2025-10-26
+592,337,Asthma,Surgery,2025-11-28
+593,618,COVID-19,Medication,2025-11-29
+594,43,Hypertension,Therapy,2025-09-01
+595,713,Asthma,Therapy,2026-03-06
+596,846,Hypertension,Medication,2025-11-23
+597,998,Flu,Therapy,2026-03-26
+598,658,Heart Disease,Routine Checkup,2025-07-08
+599,151,COVID-19,Therapy,2025-07-06
+600,387,Hypertension,Medication,2026-04-03
+601,651,Hypertension,Routine Checkup,2026-01-10
+602,119,Hypertension,Therapy,2025-12-12
+603,30,Diabetes,Surgery,2026-03-12
+604,351,COVID-19,Routine Checkup,2025-12-19
+605,790,Asthma,Medication,2025-11-18
+606,652,Hypertension,Surgery,2026-01-28
+607,335,Hypertension,Surgery,2025-08-10
+608,407,Heart Disease,Surgery,2025-08-19
+609,350,Asthma,Medication,2025-08-20
+610,680,Diabetes,Therapy,2025-10-24
+611,625,Heart Disease,Routine Checkup,2025-07-11
+612,151,Heart Disease,Routine Checkup,2025-06-23
+613,455,COVID-19,Routine Checkup,2025-08-05
+614,35,Flu,Surgery,2026-03-15
+615,724,COVID-19,Medication,2025-09-19
+616,377,COVID-19,Routine Checkup,2026-04-14
+617,230,Diabetes,Medication,2025-07-18
+618,530,COVID-19,Routine Checkup,2025-08-17
+619,469,Hypertension,Medication,2025-07-05
+620,654,Asthma,Surgery,2025-12-31
+621,606,Hypertension,Surgery,2025-10-25
+622,222,Diabetes,Surgery,2025-10-12
+623,630,Hypertension,Routine Checkup,2026-04-29
+624,2,Diabetes,Therapy,2025-08-05
+625,500,Asthma,Therapy,2026-03-04
+626,965,Hypertension,Surgery,2026-02-28
+627,616,Flu,Surgery,2025-09-12
+628,536,Asthma,Therapy,2026-01-18
+629,657,Hypertension,Routine Checkup,2025-07-18
+630,204,COVID-19,Medication,2026-03-10
+631,85,Diabetes,Therapy,2025-09-23
+632,316,Asthma,Medication,2026-05-04
+633,24,Asthma,Therapy,2026-03-01
+634,782,Asthma,Therapy,2025-11-09
+635,808,Diabetes,Medication,2026-05-14
+636,192,Hypertension,Surgery,2026-05-02
+637,881,Flu,Surgery,2025-12-11
+638,498,COVID-19,Routine Checkup,2025-08-26
+639,76,Flu,Routine Checkup,2026-02-24
+640,762,Hypertension,Surgery,2025-07-31
+641,103,Flu,Surgery,2026-02-14
+642,604,Asthma,Therapy,2025-08-03
+643,972,Hypertension,Surgery,2025-12-21
+644,8,Hypertension,Medication,2026-03-20
+645,549,Heart Disease,Routine Checkup,2025-10-14
+646,232,Diabetes,Medication,2026-02-21
+647,578,Diabetes,Routine Checkup,2026-03-18
+648,334,COVID-19,Surgery,2025-07-11
+649,130,Diabetes,Medication,2025-10-26
+650,344,Heart Disease,Routine Checkup,2025-11-30
+651,367,Diabetes,Therapy,2025-09-16
+652,188,Diabetes,Therapy,2025-08-02
+653,459,Flu,Medication,2025-10-12
+654,104,Diabetes,Medication,2025-12-04
+655,792,Asthma,Surgery,2025-07-10
+656,352,Diabetes,Surgery,2025-09-14
+657,921,Asthma,Surgery,2025-06-09
+658,910,Hypertension,Medication,2025-12-30
+659,326,Diabetes,Therapy,2025-09-01
+660,57,COVID-19,Routine Checkup,2025-09-11
+661,476,Heart Disease,Medication,2025-07-27
+662,96,Diabetes,Surgery,2026-05-15
+663,745,Diabetes,Surgery,2026-05-18
+664,952,Heart Disease,Therapy,2025-11-11
+665,634,Diabetes,Routine Checkup,2026-04-11
+666,64,Asthma,Medication,2026-04-01
+667,606,Flu,Therapy,2026-02-05
+668,428,COVID-19,Routine Checkup,2025-07-06
+669,227,Asthma,Medication,2025-09-19
+670,548,Diabetes,Therapy,2026-01-28
+671,720,Flu,Therapy,2025-11-03
+672,143,COVID-19,Medication,2026-05-06
+673,133,Hypertension,Therapy,2025-11-28
+674,644,Diabetes,Surgery,2025-10-23
+675,838,Hypertension,Routine Checkup,2026-02-11
+676,291,Hypertension,Surgery,2025-10-02
+677,87,Diabetes,Routine Checkup,2025-10-06
+678,138,Hypertension,Routine Checkup,2025-12-22
+679,708,Hypertension,Medication,2026-05-22
+680,921,Flu,Therapy,2025-10-28
+681,816,Asthma,Therapy,2025-08-27
+682,623,COVID-19,Therapy,2025-12-29
+683,401,Flu,Routine Checkup,2025-10-16
+684,511,Heart Disease,Routine Checkup,2025-09-06
+685,743,Asthma,Medication,2026-01-07
+686,400,Diabetes,Routine Checkup,2026-02-18
+687,928,Hypertension,Surgery,2025-06-26
+688,911,Flu,Medication,2025-11-28
+689,51,Hypertension,Routine Checkup,2025-08-13
+690,230,Hypertension,Routine Checkup,2025-06-21
+691,300,Hypertension,Surgery,2026-05-06
+692,504,Heart Disease,Routine Checkup,2026-04-01
+693,947,Flu,Routine Checkup,2026-02-24
+694,832,COVID-19,Surgery,2026-02-04
+695,46,Asthma,Therapy,2025-09-09
+696,896,Diabetes,Medication,2025-07-02
+697,398,Hypertension,Medication,2025-08-04
+698,936,Diabetes,Therapy,2025-12-03
+699,34,Heart Disease,Therapy,2026-03-05
+700,4,Heart Disease,Therapy,2026-02-09
+701,154,Asthma,Routine Checkup,2025-10-05
+702,530,Diabetes,Medication,2025-10-02
+703,859,COVID-19,Routine Checkup,2025-10-19
+704,148,Hypertension,Surgery,2026-01-30
+705,949,Diabetes,Medication,2026-05-06
+706,608,Flu,Surgery,2025-11-11
+707,601,COVID-19,Medication,2026-03-30
+708,411,Hypertension,Surgery,2025-12-11
+709,273,COVID-19,Medication,2025-11-18
+710,673,Diabetes,Therapy,2026-01-13
+711,82,Diabetes,Routine Checkup,2026-05-24
+712,849,COVID-19,Medication,2025-09-27
+713,667,Flu,Surgery,2025-10-18
+714,246,COVID-19,Medication,2026-02-05
+715,737,Heart Disease,Therapy,2026-01-11
+716,769,Asthma,Surgery,2026-04-14
+717,213,COVID-19,Medication,2026-02-28
+718,636,Asthma,Therapy,2026-04-24
+719,436,COVID-19,Medication,2025-08-05
+720,7,COVID-19,Surgery,2026-05-31
+721,166,Asthma,Routine Checkup,2026-03-19
+722,100,Asthma,Therapy,2025-09-09
+723,860,Flu,Medication,2025-09-18
+724,883,Asthma,Medication,2026-01-14
+725,322,Heart Disease,Surgery,2025-08-03
+726,621,Asthma,Therapy,2026-01-17
+727,787,Flu,Therapy,2025-08-10
+728,421,Hypertension,Surgery,2026-02-16
+729,580,Hypertension,Therapy,2025-11-27
+730,898,Diabetes,Routine Checkup,2026-01-03
+731,707,Diabetes,Medication,2025-06-01
+732,83,COVID-19,Therapy,2026-04-28
+733,844,Flu,Medication,2026-05-30
+734,339,Asthma,Medication,2025-11-28
+735,531,Heart Disease,Routine Checkup,2025-06-13
+736,811,Flu,Surgery,2026-05-05
+737,631,Heart Disease,Medication,2026-05-02
+738,124,Heart Disease,Surgery,2025-12-20
+739,872,Flu,Medication,2025-11-22
+740,618,Hypertension,Routine Checkup,2025-09-10
+741,694,Hypertension,Therapy,2025-07-26
+742,878,Flu,Therapy,2025-10-02
+743,47,Heart Disease,Surgery,2026-01-23
+744,71,Diabetes,Surgery,2025-09-28
+745,438,COVID-19,Medication,2025-10-25
+746,882,Asthma,Therapy,2025-11-07
+747,167,Heart Disease,Medication,2025-06-27
+748,795,Flu,Therapy,2025-07-31
+749,560,Diabetes,Therapy,2026-05-26
+750,837,Asthma,Medication,2025-10-18
+751,88,Diabetes,Medication,2026-04-27
+752,761,Hypertension,Routine Checkup,2026-05-05
+753,251,COVID-19,Surgery,2025-10-25
+754,582,Hypertension,Routine Checkup,2025-06-06
+755,720,Hypertension,Surgery,2026-03-17
+756,977,Flu,Therapy,2025-11-24
+757,532,Asthma,Therapy,2025-06-13
+758,701,Hypertension,Medication,2025-10-18
+759,9,Asthma,Therapy,2025-12-28
+760,203,Asthma,Routine Checkup,2025-09-11
+761,241,Heart Disease,Routine Checkup,2026-01-16
+762,33,Flu,Medication,2025-12-18
+763,507,Heart Disease,Routine Checkup,2026-01-21
+764,142,Hypertension,Routine Checkup,2025-09-19
+765,245,COVID-19,Medication,2025-11-27
+766,165,Heart Disease,Routine Checkup,2025-09-14
+767,431,Diabetes,Surgery,2025-08-23
+768,99,Flu,Medication,2026-03-01
+769,49,Flu,Medication,2025-09-01
+770,568,Flu,Surgery,2025-10-18
+771,825,Hypertension,Medication,2025-07-10
+772,991,Diabetes,Surgery,2025-12-04
+773,914,Flu,Medication,2026-01-23
+774,786,Diabetes,Therapy,2026-03-24
+775,169,Asthma,Therapy,2025-12-03
+776,496,Asthma,Medication,2026-03-02
+777,184,Asthma,Routine Checkup,2025-11-07
+778,863,COVID-19,Therapy,2025-09-08
+779,660,Heart Disease,Surgery,2025-11-08
+780,130,Hypertension,Medication,2025-09-30
+781,565,Diabetes,Surgery,2025-08-18
+782,749,Hypertension,Medication,2026-04-12
+783,833,Asthma,Therapy,2025-09-21
+784,434,Asthma,Medication,2025-10-26
+785,491,Hypertension,Therapy,2025-09-03
+786,338,Heart Disease,Routine Checkup,2026-04-04
+787,556,Asthma,Routine Checkup,2025-07-02
+788,636,Flu,Therapy,2025-10-18
+789,988,Hypertension,Routine Checkup,2025-10-19
+790,897,Hypertension,Routine Checkup,2026-05-13
+791,632,Flu,Medication,2026-05-22
+792,128,Flu,Surgery,2025-07-15
+793,760,Hypertension,Surgery,2025-06-22
+794,700,Hypertension,Surgery,2025-07-05
+795,749,COVID-19,Medication,2025-06-15
+796,996,Asthma,Surgery,2025-08-21
+797,824,Hypertension,Therapy,2026-05-15
+798,917,COVID-19,Surgery,2026-01-25
+799,367,Heart Disease,Routine Checkup,2025-08-12
+800,922,COVID-19,Routine Checkup,2026-02-27
+801,452,Diabetes,Surgery,2025-07-30
+802,945,Diabetes,Surgery,2025-11-10
+803,43,Diabetes,Surgery,2026-01-16
+804,620,Asthma,Routine Checkup,2026-01-22
+805,181,COVID-19,Medication,2026-01-08
+806,433,Heart Disease,Routine Checkup,2025-11-14
+807,233,Asthma,Surgery,2025-12-03
+808,268,Heart Disease,Routine Checkup,2026-01-28
+809,965,Heart Disease,Surgery,2025-10-11
+810,517,Diabetes,Routine Checkup,2025-12-20
+811,196,COVID-19,Medication,2026-01-30
+812,232,Hypertension,Therapy,2026-01-19
+813,16,Heart Disease,Therapy,2026-03-06
+814,894,Diabetes,Surgery,2026-01-12
+815,218,COVID-19,Medication,2025-09-29
+816,853,Diabetes,Routine Checkup,2026-04-27
+817,431,Heart Disease,Surgery,2026-05-15
+818,465,Diabetes,Therapy,2025-12-23
+819,40,Diabetes,Surgery,2026-01-28
+820,412,Asthma,Medication,2026-05-02
+821,584,COVID-19,Routine Checkup,2025-12-07
+822,251,Asthma,Therapy,2025-10-19
+823,290,Flu,Routine Checkup,2026-03-31
+824,1000,COVID-19,Surgery,2026-01-11
+825,899,Asthma,Surgery,2025-06-08
+826,756,COVID-19,Therapy,2025-11-23
+827,415,Flu,Surgery,2025-10-18
+828,16,Diabetes,Therapy,2025-07-19
+829,60,Hypertension,Routine Checkup,2025-12-29
+830,922,Diabetes,Surgery,2025-08-03
+831,323,Asthma,Medication,2026-05-27
+832,255,Flu,Therapy,2025-06-29
+833,494,Hypertension,Routine Checkup,2026-02-28
+834,889,Diabetes,Therapy,2026-04-09
+835,200,Diabetes,Medication,2025-08-18
+836,273,Hypertension,Routine Checkup,2026-04-08
+837,177,Diabetes,Routine Checkup,2025-12-21
+838,144,Flu,Surgery,2025-10-03
+839,469,Flu,Routine Checkup,2025-11-20
+840,741,Flu,Medication,2025-08-31
+841,41,Heart Disease,Medication,2025-09-12
+842,803,Diabetes,Routine Checkup,2026-01-26
+843,900,Heart Disease,Surgery,2026-05-16
+844,217,Asthma,Medication,2025-12-17
+845,978,COVID-19,Medication,2025-09-19
+846,398,Asthma,Therapy,2025-10-10
+847,752,Diabetes,Surgery,2026-04-21
+848,91,Flu,Medication,2025-12-23
+849,405,Asthma,Routine Checkup,2025-11-27
+850,745,Diabetes,Medication,2026-02-17
+851,495,Hypertension,Medication,2026-02-22
+852,576,Hypertension,Surgery,2025-07-10
+853,642,Asthma,Therapy,2025-07-10
+854,61,Asthma,Routine Checkup,2026-02-17
+855,428,Flu,Medication,2025-07-31
+856,439,Hypertension,Therapy,2026-03-22
+857,362,Flu,Therapy,2026-04-10
+858,314,Asthma,Surgery,2025-12-09
+859,726,Hypertension,Therapy,2026-05-24
+860,993,Flu,Medication,2025-12-10
+861,40,Diabetes,Medication,2026-05-12
+862,458,Hypertension,Medication,2026-04-03
+863,879,COVID-19,Medication,2025-08-07
+864,183,Hypertension,Routine Checkup,2025-10-14
+865,231,Hypertension,Surgery,2026-03-20
+866,729,Diabetes,Therapy,2026-03-31
+867,798,Flu,Routine Checkup,2026-05-16
+868,267,Flu,Medication,2025-09-07
+869,257,Asthma,Therapy,2026-04-02
+870,735,Heart Disease,Surgery,2025-11-22
+871,65,COVID-19,Surgery,2025-09-03
+872,285,Heart Disease,Therapy,2025-08-12
+873,25,Asthma,Medication,2026-02-05
+874,925,COVID-19,Therapy,2026-03-14
+875,496,Flu,Medication,2026-05-01
+876,727,COVID-19,Surgery,2026-04-24
+877,126,Diabetes,Therapy,2025-08-17
+878,569,COVID-19,Medication,2026-05-14
+879,361,Flu,Surgery,2026-04-29
+880,697,Diabetes,Medication,2026-05-20
+881,972,Heart Disease,Surgery,2025-08-24
+882,342,Flu,Medication,2025-08-06
+883,188,Heart Disease,Surgery,2026-01-07
+884,514,COVID-19,Medication,2026-02-10
+885,709,COVID-19,Surgery,2025-07-30
+886,693,Heart Disease,Therapy,2025-12-23
+887,715,COVID-19,Medication,2026-04-02
+888,218,Hypertension,Surgery,2025-09-13
+889,526,COVID-19,Routine Checkup,2026-02-22
+890,813,Asthma,Surgery,2026-05-31
+891,787,Flu,Surgery,2026-04-19
+892,430,Flu,Routine Checkup,2025-12-11
+893,691,Flu,Routine Checkup,2025-08-24
+894,56,Diabetes,Medication,2025-08-04
+895,623,Hypertension,Medication,2025-10-23
+896,655,Asthma,Routine Checkup,2026-03-20
+897,534,Asthma,Surgery,2026-02-18
+898,52,Asthma,Therapy,2025-07-11
+899,61,Flu,Routine Checkup,2026-02-03
+900,782,Asthma,Therapy,2026-04-06
+901,727,COVID-19,Routine Checkup,2026-04-14
+902,352,Diabetes,Medication,2025-12-27
+903,588,COVID-19,Medication,2026-01-25
+904,90,Diabetes,Routine Checkup,2025-09-08
+905,834,Diabetes,Routine Checkup,2026-02-02
+906,686,COVID-19,Routine Checkup,2025-11-07
+907,929,Diabetes,Medication,2025-07-23
+908,643,COVID-19,Surgery,2025-09-08
+909,601,Heart Disease,Therapy,2026-03-25
+910,307,Asthma,Therapy,2025-09-13
+911,809,COVID-19,Surgery,2026-03-02
+912,582,Hypertension,Routine Checkup,2025-06-13
+913,402,COVID-19,Routine Checkup,2026-02-22
+914,828,Flu,Therapy,2025-12-13
+915,356,Asthma,Surgery,2025-08-17
+916,411,Asthma,Routine Checkup,2026-05-15
+917,953,COVID-19,Medication,2026-02-23
+918,593,Asthma,Therapy,2025-11-27
+919,388,Diabetes,Medication,2025-10-28
+920,290,Diabetes,Surgery,2026-04-06
+921,232,COVID-19,Medication,2026-02-24
+922,837,Flu,Surgery,2025-11-09
+923,835,Flu,Medication,2025-11-13
+924,919,COVID-19,Therapy,2026-02-12
+925,785,COVID-19,Medication,2025-11-07
+926,998,Hypertension,Medication,2026-05-04
+927,877,Hypertension,Routine Checkup,2025-10-19
+928,665,Hypertension,Surgery,2025-07-24
+929,583,Diabetes,Therapy,2025-09-25
+930,582,Flu,Routine Checkup,2026-01-03
+931,797,Asthma,Therapy,2025-12-29
+932,489,Asthma,Routine Checkup,2025-07-26
+933,644,Heart Disease,Medication,2026-05-05
+934,294,Hypertension,Routine Checkup,2025-08-06
+935,304,Hypertension,Therapy,2025-06-27
+936,538,Diabetes,Medication,2026-05-09
+937,276,Diabetes,Therapy,2026-02-16
+938,825,Hypertension,Therapy,2025-11-13
+939,180,Heart Disease,Surgery,2025-08-06
+940,808,Flu,Therapy,2025-07-18
+941,587,Asthma,Surgery,2025-08-10
+942,846,Flu,Medication,2025-11-24
+943,74,COVID-19,Medication,2026-04-15
+944,310,Heart Disease,Therapy,2026-01-03
+945,44,Hypertension,Routine Checkup,2025-10-28
+946,695,Diabetes,Routine Checkup,2026-03-25
+947,937,Diabetes,Routine Checkup,2025-08-16
+948,863,Heart Disease,Surgery,2025-06-19
+949,985,Asthma,Therapy,2025-12-27
+950,756,Diabetes,Medication,2025-06-03
+951,910,COVID-19,Surgery,2025-10-20
+952,41,Asthma,Routine Checkup,2026-01-15
+953,417,Diabetes,Therapy,2026-05-28
+954,853,Heart Disease,Routine Checkup,2025-09-26
+955,492,Hypertension,Surgery,2025-06-09
+956,740,COVID-19,Routine Checkup,2026-04-23
+957,940,Hypertension,Routine Checkup,2025-12-09
+958,433,Flu,Surgery,2025-08-18
+959,427,Diabetes,Routine Checkup,2026-03-22
+960,584,Hypertension,Therapy,2025-11-04
+961,766,Heart Disease,Surgery,2026-01-05
+962,709,Hypertension,Medication,2025-11-06
+963,34,COVID-19,Surgery,2026-04-18
+964,688,Asthma,Surgery,2025-12-20
+965,871,Hypertension,Surgery,2025-10-08
+966,850,Diabetes,Therapy,2025-11-25
+967,142,Diabetes,Medication,2025-11-16
+968,278,Flu,Surgery,2025-11-07
+969,963,Hypertension,Therapy,2025-10-14
+970,29,COVID-19,Medication,2026-01-23
+971,278,Diabetes,Routine Checkup,2025-11-07
+972,209,Heart Disease,Routine Checkup,2025-06-05
+973,924,Asthma,Therapy,2025-10-27
+974,978,Diabetes,Medication,2025-10-06
+975,335,Flu,Medication,2025-12-07
+976,148,Diabetes,Medication,2026-02-18
+977,510,COVID-19,Therapy,2026-01-21
+978,103,Diabetes,Therapy,2025-11-10
+979,503,Diabetes,Therapy,2025-12-27
+980,17,Heart Disease,Surgery,2026-02-19
+981,530,Diabetes,Routine Checkup,2025-07-01
+982,482,Asthma,Surgery,2025-12-21
+983,960,Hypertension,Routine Checkup,2026-05-26
+984,669,Hypertension,Therapy,2025-10-16
+985,614,Heart Disease,Routine Checkup,2025-10-14
+986,466,Heart Disease,Therapy,2026-04-10
+987,401,COVID-19,Surgery,2026-02-09
+988,147,COVID-19,Surgery,2025-11-16
+989,705,Hypertension,Therapy,2026-03-10
+990,825,Diabetes,Medication,2026-01-09
+991,518,COVID-19,Surgery,2025-09-30
+992,660,Hypertension,Therapy,2025-07-08
+993,581,COVID-19,Routine Checkup,2026-05-19
+994,86,Heart Disease,Routine Checkup,2026-05-13
+995,612,Heart Disease,Therapy,2026-02-01
+996,239,Heart Disease,Routine Checkup,2026-02-17
+997,156,Hypertension,Medication,2026-01-16
+998,70,Diabetes,Routine Checkup,2026-01-30
+999,786,Flu,Surgery,2025-09-23
+1000,318,COVID-19,Therapy,2026-03-28
+1001,843,Flu,Routine Checkup,2026-01-12
+1002,15,Heart Disease,Routine Checkup,2026-01-10
+1003,361,Flu,Surgery,2025-09-04
+1004,887,Asthma,Surgery,2026-01-23
+1005,691,COVID-19,Routine Checkup,2025-11-21
+1006,557,COVID-19,Surgery,2025-11-14
+1007,672,COVID-19,Surgery,2026-05-23
+1008,130,Diabetes,Routine Checkup,2026-05-09
+1009,426,Hypertension,Medication,2025-08-02
+1010,403,COVID-19,Routine Checkup,2026-03-04
+1011,651,COVID-19,Routine Checkup,2025-08-22
+1012,871,Asthma,Therapy,2026-02-09
+1013,941,Heart Disease,Routine Checkup,2025-06-05
+1014,974,COVID-19,Medication,2025-09-03
+1015,562,COVID-19,Surgery,2026-05-01
+1016,589,Flu,Routine Checkup,2025-06-10
+1017,638,Hypertension,Therapy,2026-05-31
+1018,553,Flu,Therapy,2025-07-01
+1019,992,Heart Disease,Therapy,2025-08-26
+1020,855,COVID-19,Therapy,2025-06-21
+1021,556,Asthma,Therapy,2025-11-28
+1022,134,Flu,Surgery,2026-05-08
+1023,269,Diabetes,Routine Checkup,2025-08-21
+1024,617,COVID-19,Therapy,2026-04-09
+1025,884,Diabetes,Therapy,2025-07-02
+1026,191,Flu,Medication,2025-10-27
+1027,309,Flu,Routine Checkup,2025-11-19
+1028,633,Hypertension,Surgery,2025-07-21
+1029,529,Diabetes,Surgery,2025-08-12
+1030,557,Flu,Therapy,2026-03-30
+1031,190,Asthma,Therapy,2026-01-26
+1032,240,Heart Disease,Routine Checkup,2026-01-27
+1033,165,COVID-19,Therapy,2025-11-04
+1034,472,Diabetes,Surgery,2026-01-11
+1035,751,Hypertension,Therapy,2026-03-07
+1036,247,COVID-19,Therapy,2025-09-01
+1037,262,Diabetes,Therapy,2026-01-13
+1038,87,Flu,Surgery,2026-03-12
+1039,417,Diabetes,Surgery,2025-06-20
+1040,964,Diabetes,Surgery,2026-03-30
+1041,900,Asthma,Medication,2025-09-15
+1042,668,Diabetes,Therapy,2025-10-04
+1043,801,COVID-19,Surgery,2025-07-13
+1044,798,Asthma,Surgery,2026-02-28
+1045,36,Asthma,Medication,2025-09-16
+1046,687,Flu,Therapy,2025-08-16
+1047,648,Heart Disease,Routine Checkup,2026-01-21
+1048,802,Heart Disease,Surgery,2026-01-20
+1049,925,Flu,Medication,2025-06-04
+1050,889,Heart Disease,Surgery,2026-05-03
+1051,757,Diabetes,Therapy,2025-11-10
+1052,27,Heart Disease,Medication,2025-11-22
+1053,256,Flu,Surgery,2026-05-20
+1054,90,COVID-19,Medication,2026-04-08
+1055,814,Asthma,Medication,2026-05-19
+1056,968,Hypertension,Therapy,2026-05-18
+1057,298,Hypertension,Medication,2025-08-01
+1058,148,Hypertension,Routine Checkup,2026-01-06
+1059,274,Hypertension,Routine Checkup,2026-03-08
+1060,211,Diabetes,Therapy,2025-08-18
+1061,912,Heart Disease,Routine Checkup,2025-09-25
+1062,940,Hypertension,Surgery,2025-08-27
+1063,767,COVID-19,Medication,2025-06-03
+1064,435,Hypertension,Therapy,2025-11-09
+1065,643,Diabetes,Therapy,2025-11-09
+1066,98,COVID-19,Medication,2025-10-26
+1067,343,Flu,Routine Checkup,2025-07-05
+1068,417,Hypertension,Surgery,2025-11-17
+1069,4,Asthma,Routine Checkup,2025-10-01
+1070,469,COVID-19,Medication,2025-11-02
+1071,58,COVID-19,Routine Checkup,2025-08-05
+1072,677,Asthma,Medication,2025-07-31
+1073,741,Flu,Therapy,2026-01-08
+1074,478,Asthma,Medication,2026-04-28
+1075,420,Flu,Medication,2025-12-26
+1076,102,Hypertension,Routine Checkup,2026-01-13
+1077,92,Heart Disease,Routine Checkup,2025-09-04
+1078,499,Flu,Surgery,2025-09-22
+1079,647,COVID-19,Routine Checkup,2025-06-22
+1080,456,Hypertension,Routine Checkup,2025-07-08
+1081,684,Diabetes,Therapy,2026-01-07
+1082,304,COVID-19,Routine Checkup,2025-08-23
+1083,517,Asthma,Medication,2025-10-07
+1084,852,COVID-19,Routine Checkup,2026-04-10
+1085,571,Hypertension,Medication,2025-07-24
+1086,283,Diabetes,Therapy,2025-08-07
+1087,278,Flu,Therapy,2025-10-30
+1088,663,COVID-19,Routine Checkup,2025-12-21
+1089,2,Heart Disease,Therapy,2025-06-25
+1090,446,Heart Disease,Therapy,2025-11-03
+1091,117,COVID-19,Medication,2026-05-23
+1092,342,Asthma,Surgery,2025-11-03
+1093,245,COVID-19,Medication,2026-02-15
+1094,692,Flu,Routine Checkup,2026-02-21
+1095,791,COVID-19,Routine Checkup,2025-09-20
+1096,261,Diabetes,Routine Checkup,2026-04-04
+1097,790,Flu,Therapy,2026-04-06
+1098,544,Diabetes,Medication,2025-07-11
+1099,461,Heart Disease,Medication,2025-07-12
+1100,473,Flu,Routine Checkup,2026-01-08
+1101,210,Heart Disease,Medication,2026-04-28
+1102,793,Diabetes,Therapy,2025-08-02
+1103,991,Flu,Surgery,2026-04-18
+1104,387,Asthma,Surgery,2026-04-02
+1105,462,Asthma,Therapy,2025-12-20
+1106,23,Asthma,Routine Checkup,2025-08-06
+1107,445,Diabetes,Surgery,2026-03-07
+1108,611,Hypertension,Therapy,2025-12-04
+1109,142,COVID-19,Therapy,2025-12-03
+1110,198,Asthma,Therapy,2025-08-22
+1111,228,Hypertension,Therapy,2025-07-29
+1112,685,Heart Disease,Routine Checkup,2025-07-18
+1113,440,Flu,Routine Checkup,2025-10-26
+1114,744,Heart Disease,Medication,2025-07-23
+1115,39,Asthma,Surgery,2025-12-11
+1116,427,Asthma,Medication,2026-04-08
+1117,895,Asthma,Medication,2025-07-06
+1118,391,Hypertension,Medication,2025-11-10
+1119,701,COVID-19,Routine Checkup,2025-11-14
+1120,914,Flu,Surgery,2025-10-28
+1121,474,Asthma,Medication,2025-08-07
+1122,898,COVID-19,Medication,2026-01-27
+1123,232,Hypertension,Therapy,2025-08-09
+1124,617,COVID-19,Therapy,2025-10-02
+1125,879,Diabetes,Medication,2026-01-31
+1126,773,Diabetes,Routine Checkup,2026-04-09
+1127,253,Heart Disease,Therapy,2025-07-05
+1128,400,Diabetes,Surgery,2026-03-12
+1129,424,Heart Disease,Therapy,2026-02-16
+1130,977,Diabetes,Medication,2025-08-06
+1131,548,Diabetes,Therapy,2025-09-01
+1132,848,Diabetes,Routine Checkup,2025-06-11
+1133,182,Flu,Surgery,2025-12-03
+1134,277,Asthma,Routine Checkup,2026-01-03
+1135,407,Diabetes,Medication,2025-10-18
+1136,373,Heart Disease,Therapy,2026-01-30
+1137,468,Heart Disease,Routine Checkup,2026-02-24
+1138,272,Diabetes,Routine Checkup,2025-11-29
+1139,927,Diabetes,Medication,2026-05-06
+1140,772,Hypertension,Medication,2025-10-29
+1141,23,COVID-19,Surgery,2025-10-13
+1142,325,Asthma,Therapy,2026-05-11
+1143,430,Diabetes,Routine Checkup,2025-06-11
+1144,718,COVID-19,Therapy,2026-04-29
+1145,676,Diabetes,Therapy,2026-02-20
+1146,439,Heart Disease,Routine Checkup,2025-12-14
+1147,922,Flu,Medication,2026-02-19
+1148,557,COVID-19,Therapy,2025-10-16
+1149,41,Asthma,Routine Checkup,2025-06-25
+1150,359,Hypertension,Routine Checkup,2026-01-30
+1151,68,Diabetes,Medication,2025-07-09
+1152,913,Hypertension,Routine Checkup,2026-01-09
+1153,94,Heart Disease,Routine Checkup,2026-04-20
+1154,715,Flu,Routine Checkup,2025-11-10
+1155,217,Heart Disease,Routine Checkup,2025-10-30
+1156,669,COVID-19,Therapy,2026-05-11
+1157,508,Heart Disease,Routine Checkup,2025-10-28
+1158,782,Flu,Therapy,2026-05-12
+1159,801,Flu,Surgery,2025-09-28
+1160,419,Hypertension,Surgery,2026-04-06
+1161,902,COVID-19,Medication,2025-09-15
+1162,727,Hypertension,Surgery,2025-07-09
+1163,22,Flu,Surgery,2025-11-29
+1164,952,Flu,Routine Checkup,2025-07-16
+1165,509,Asthma,Medication,2026-03-09
+1166,310,Asthma,Medication,2025-11-19
+1167,687,COVID-19,Medication,2026-04-08
+1168,315,Diabetes,Medication,2026-01-18
+1169,68,Heart Disease,Surgery,2025-08-04
+1170,215,Asthma,Medication,2026-04-25
+1171,900,Heart Disease,Therapy,2025-09-09
+1172,980,COVID-19,Therapy,2025-11-02
+1173,702,COVID-19,Therapy,2026-03-18
+1174,630,Heart Disease,Therapy,2025-12-02
+1175,93,Flu,Medication,2026-04-05
+1176,522,Heart Disease,Surgery,2026-02-20
+1177,556,COVID-19,Medication,2026-04-24
+1178,676,Diabetes,Therapy,2025-11-03
+1179,483,Asthma,Surgery,2025-11-04
+1180,38,COVID-19,Medication,2025-11-21
+1181,91,Diabetes,Therapy,2026-01-23
+1182,31,Heart Disease,Routine Checkup,2025-07-07
+1183,411,Diabetes,Medication,2025-09-12
+1184,758,Asthma,Routine Checkup,2025-12-10
+1185,789,Diabetes,Therapy,2025-08-05
+1186,492,Asthma,Medication,2026-03-06
+1187,507,Asthma,Therapy,2026-03-24
+1188,779,Asthma,Routine Checkup,2025-07-01
+1189,765,COVID-19,Therapy,2025-10-26
+1190,976,COVID-19,Medication,2025-12-07
+1191,7,Heart Disease,Medication,2025-09-24
+1192,693,Diabetes,Routine Checkup,2026-03-16
+1193,740,Hypertension,Medication,2026-03-02
+1194,645,Diabetes,Surgery,2026-04-16
+1195,553,COVID-19,Routine Checkup,2026-02-20
+1196,989,Diabetes,Surgery,2025-06-13
+1197,727,Flu,Surgery,2026-01-05
+1198,843,Hypertension,Surgery,2025-07-20
+1199,827,COVID-19,Therapy,2025-10-04
+1200,501,Diabetes,Therapy,2025-07-07
+1201,644,Asthma,Medication,2025-06-20
+1202,54,COVID-19,Therapy,2026-05-26
+1203,617,COVID-19,Medication,2025-06-17
+1204,186,Asthma,Surgery,2026-03-12
+1205,84,Diabetes,Medication,2025-10-28
+1206,813,COVID-19,Routine Checkup,2026-03-24
+1207,107,Diabetes,Surgery,2025-10-12
+1208,865,Heart Disease,Therapy,2026-02-25
+1209,938,COVID-19,Medication,2026-03-10
+1210,245,Asthma,Therapy,2025-06-05
+1211,351,Hypertension,Medication,2025-08-10
+1212,99,Heart Disease,Medication,2025-09-16
+1213,332,COVID-19,Medication,2025-07-10
+1214,555,Diabetes,Surgery,2026-05-21
+1215,505,Hypertension,Therapy,2025-07-03
+1216,242,Diabetes,Therapy,2025-11-23
+1217,854,Heart Disease,Surgery,2026-04-12
+1218,948,Flu,Routine Checkup,2025-09-19
+1219,876,Flu,Therapy,2025-12-20
+1220,649,Heart Disease,Medication,2026-02-22
+1221,91,Diabetes,Surgery,2026-03-28
+1222,444,Heart Disease,Surgery,2026-02-04
+1223,545,Heart Disease,Surgery,2025-06-26
+1224,711,COVID-19,Therapy,2026-04-14
+1225,508,Heart Disease,Therapy,2025-09-22
+1226,24,Flu,Routine Checkup,2025-07-02
+1227,438,Flu,Therapy,2025-10-25
+1228,924,Hypertension,Surgery,2026-02-19
+1229,33,COVID-19,Routine Checkup,2025-12-19
+1230,739,Diabetes,Medication,2025-07-16
+1231,53,Diabetes,Therapy,2026-01-09
+1232,776,COVID-19,Routine Checkup,2025-07-23
+1233,264,Flu,Routine Checkup,2025-09-10
+1234,209,Flu,Therapy,2025-07-27
+1235,374,Flu,Medication,2025-10-26
+1236,166,Flu,Routine Checkup,2026-03-24
+1237,499,Asthma,Medication,2025-07-22
+1238,100,Diabetes,Surgery,2026-05-22
+1239,192,Flu,Therapy,2025-12-10
+1240,830,COVID-19,Therapy,2026-02-27
+1241,539,Asthma,Surgery,2026-03-16
+1242,383,Diabetes,Routine Checkup,2026-01-06
+1243,860,Diabetes,Routine Checkup,2025-12-27
+1244,654,Heart Disease,Medication,2026-03-03
+1245,530,Hypertension,Routine Checkup,2025-11-27
+1246,549,Heart Disease,Medication,2026-02-18
+1247,30,Heart Disease,Surgery,2025-11-28
+1248,787,COVID-19,Therapy,2025-08-23
+1249,709,Heart Disease,Surgery,2026-02-05
+1250,474,Heart Disease,Medication,2025-06-24
+1251,892,Hypertension,Routine Checkup,2026-02-19
+1252,855,Hypertension,Medication,2025-11-25
+1253,85,Diabetes,Medication,2025-09-03
+1254,311,Flu,Medication,2025-07-08
+1255,42,Diabetes,Medication,2025-10-18
+1256,38,Flu,Therapy,2025-12-01
+1257,694,Diabetes,Surgery,2025-06-17
+1258,990,Hypertension,Medication,2026-02-10
+1259,337,Asthma,Routine Checkup,2026-01-05
+1260,930,Heart Disease,Surgery,2025-08-02
+1261,406,Asthma,Surgery,2025-06-20
+1262,3,Flu,Medication,2026-03-10
+1263,752,Hypertension,Surgery,2025-09-03
+1264,977,Diabetes,Medication,2025-12-20
+1265,705,Heart Disease,Routine Checkup,2026-01-21
+1266,865,Asthma,Routine Checkup,2025-06-04
+1267,335,COVID-19,Routine Checkup,2025-11-18
+1268,766,Asthma,Surgery,2026-04-09
+1269,622,Heart Disease,Surgery,2025-12-02
+1270,85,Hypertension,Therapy,2025-12-10
+1271,440,Heart Disease,Routine Checkup,2026-03-11
+1272,431,Heart Disease,Medication,2026-05-19
+1273,334,Hypertension,Medication,2026-06-01
+1274,674,Asthma,Routine Checkup,2025-08-26
+1275,957,Hypertension,Medication,2026-03-17
+1276,177,COVID-19,Medication,2026-02-06
+1277,126,Asthma,Therapy,2026-04-20
+1278,801,Diabetes,Therapy,2026-04-09
+1279,575,Hypertension,Medication,2026-03-30
+1280,131,Asthma,Medication,2026-01-10
+1281,223,Heart Disease,Medication,2026-05-18
+1282,589,Heart Disease,Therapy,2026-06-01
+1283,943,Asthma,Surgery,2025-10-27
+1284,656,Asthma,Medication,2025-10-31
+1285,112,Heart Disease,Therapy,2026-04-19
+1286,689,Hypertension,Surgery,2026-05-09
+1287,775,COVID-19,Surgery,2025-09-22
+1288,240,Heart Disease,Medication,2025-10-03
+1289,684,COVID-19,Routine Checkup,2025-07-31
+1290,383,COVID-19,Medication,2025-09-10
+1291,141,Hypertension,Surgery,2026-03-26
+1292,45,Hypertension,Therapy,2025-08-09
+1293,156,Flu,Therapy,2026-05-19
+1294,468,Flu,Medication,2025-06-02
+1295,164,Flu,Medication,2026-01-08
+1296,390,Heart Disease,Medication,2025-12-22
+1297,684,Asthma,Routine Checkup,2025-10-21
+1298,633,Flu,Routine Checkup,2025-09-26
+1299,335,Flu,Surgery,2026-01-12
+1300,861,Flu,Surgery,2025-07-17
+1301,331,Heart Disease,Surgery,2026-04-13
+1302,575,Asthma,Therapy,2026-05-25
+1303,77,COVID-19,Routine Checkup,2025-08-05
+1304,498,Diabetes,Medication,2025-12-22
+1305,959,Asthma,Routine Checkup,2025-11-05
+1306,297,Flu,Therapy,2026-04-16
+1307,939,Heart Disease,Therapy,2026-04-11
+1308,283,Heart Disease,Therapy,2026-02-25
+1309,73,Flu,Routine Checkup,2025-12-31
+1310,855,Flu,Medication,2025-09-03
+1311,489,Flu,Surgery,2025-10-22
+1312,607,Diabetes,Therapy,2026-01-09
+1313,493,Flu,Routine Checkup,2026-05-01
+1314,765,Asthma,Medication,2025-08-18
+1315,146,Hypertension,Surgery,2025-12-22
+1316,281,Heart Disease,Medication,2025-08-19
+1317,899,Heart Disease,Therapy,2025-07-26
+1318,684,Hypertension,Routine Checkup,2025-10-24
+1319,864,COVID-19,Therapy,2025-10-23
+1320,994,Heart Disease,Therapy,2025-10-16
+1321,138,COVID-19,Medication,2026-03-04
+1322,115,Hypertension,Medication,2026-01-03
+1323,935,Diabetes,Therapy,2025-08-25
+1324,619,Flu,Medication,2026-04-04
+1325,550,Heart Disease,Surgery,2026-05-04
+1326,457,Flu,Therapy,2026-05-21
+1327,698,Flu,Surgery,2025-08-16
+1328,194,Diabetes,Routine Checkup,2025-08-22
+1329,417,COVID-19,Medication,2026-04-01
+1330,689,COVID-19,Therapy,2025-12-07
+1331,71,Hypertension,Routine Checkup,2025-06-13
+1332,876,Asthma,Routine Checkup,2026-05-27
+1333,940,COVID-19,Surgery,2026-05-10
+1334,578,Hypertension,Surgery,2026-04-17
+1335,862,Hypertension,Routine Checkup,2025-10-11
+1336,901,Flu,Routine Checkup,2025-09-10
+1337,416,Hypertension,Routine Checkup,2025-06-27
+1338,738,Diabetes,Routine Checkup,2025-07-07
+1339,651,Asthma,Therapy,2025-12-18
+1340,812,COVID-19,Medication,2026-05-21
+1341,241,Flu,Medication,2026-05-25
+1342,610,Heart Disease,Surgery,2025-10-10
+1343,882,Hypertension,Medication,2025-07-24
+1344,76,COVID-19,Routine Checkup,2026-04-25
+1345,857,Hypertension,Medication,2025-12-29
+1346,532,Hypertension,Medication,2026-01-21
+1347,353,Flu,Therapy,2026-02-21
+1348,783,Flu,Medication,2025-07-15
+1349,24,COVID-19,Routine Checkup,2025-10-20
+1350,974,Hypertension,Routine Checkup,2025-07-22
+1351,194,COVID-19,Medication,2026-05-21
+1352,119,COVID-19,Medication,2026-01-14
+1353,746,Flu,Medication,2026-04-07
+1354,142,Diabetes,Medication,2026-03-30
+1355,229,Diabetes,Therapy,2025-11-12
+1356,551,Heart Disease,Therapy,2025-11-10
+1357,685,Diabetes,Surgery,2025-12-04
+1358,936,COVID-19,Medication,2026-02-28
+1359,561,Asthma,Medication,2025-07-12
+1360,697,Diabetes,Routine Checkup,2025-07-08
+1361,520,COVID-19,Medication,2025-11-08
+1362,996,Flu,Medication,2025-10-22
+1363,7,Heart Disease,Therapy,2025-08-20
+1364,808,Hypertension,Medication,2025-08-28
+1365,668,Heart Disease,Surgery,2025-06-04
+1366,283,Hypertension,Therapy,2025-06-20
+1367,38,Hypertension,Surgery,2025-08-07
+1368,663,Hypertension,Medication,2026-02-15
+1369,2,COVID-19,Medication,2025-11-17
+1370,903,COVID-19,Surgery,2025-07-03
+1371,496,Asthma,Medication,2026-06-01
+1372,257,Diabetes,Surgery,2025-12-26
+1373,164,COVID-19,Therapy,2025-09-13
+1374,818,Hypertension,Surgery,2025-07-29
+1375,637,Diabetes,Medication,2025-07-04
+1376,185,Hypertension,Routine Checkup,2026-01-14
+1377,898,Heart Disease,Medication,2025-12-03
+1378,86,Asthma,Surgery,2025-07-29
+1379,986,COVID-19,Medication,2025-10-11
+1380,863,COVID-19,Medication,2025-12-10
+1381,856,COVID-19,Therapy,2025-06-24
+1382,765,Asthma,Routine Checkup,2026-01-16
+1383,177,Asthma,Therapy,2025-10-11
+1384,753,Asthma,Surgery,2025-08-18
+1385,748,Asthma,Therapy,2026-04-13
+1386,960,Hypertension,Routine Checkup,2025-06-02
+1387,138,Hypertension,Routine Checkup,2026-05-09
+1388,284,Asthma,Surgery,2025-10-09
+1389,704,Heart Disease,Surgery,2025-11-17
+1390,195,COVID-19,Surgery,2026-05-17
+1391,710,Hypertension,Medication,2025-11-17
+1392,408,Flu,Therapy,2026-01-25
+1393,748,Asthma,Therapy,2026-04-15
+1394,779,Hypertension,Medication,2025-06-23
+1395,207,Diabetes,Medication,2025-06-16
+1396,560,Flu,Surgery,2026-04-15
+1397,730,Hypertension,Therapy,2026-03-16
+1398,195,Heart Disease,Therapy,2026-01-05
+1399,843,Asthma,Routine Checkup,2025-11-22
+1400,109,Heart Disease,Routine Checkup,2025-12-13
+1401,172,COVID-19,Therapy,2026-04-26
+1402,785,Heart Disease,Therapy,2025-12-25
+1403,649,COVID-19,Therapy,2025-10-21
+1404,335,Asthma,Therapy,2026-03-21
+1405,193,Flu,Routine Checkup,2025-11-09
+1406,689,Flu,Therapy,2025-08-01
+1407,106,Heart Disease,Medication,2026-03-21
+1408,387,Hypertension,Surgery,2025-10-04
+1409,971,Flu,Therapy,2025-08-29
+1410,63,Flu,Surgery,2025-12-09
+1411,178,COVID-19,Therapy,2025-09-12
+1412,808,Asthma,Routine Checkup,2025-08-09
+1413,285,Diabetes,Routine Checkup,2026-05-27
+1414,189,Heart Disease,Surgery,2026-05-18
+1415,323,Heart Disease,Therapy,2025-11-03
+1416,188,COVID-19,Therapy,2026-05-23
+1417,739,COVID-19,Surgery,2025-12-09
+1418,280,Asthma,Medication,2026-05-08
+1419,560,Diabetes,Surgery,2025-08-27
+1420,97,Diabetes,Surgery,2025-11-23
+1421,290,Diabetes,Routine Checkup,2025-08-07
+1422,324,Flu,Medication,2026-02-03
+1423,656,Heart Disease,Surgery,2026-04-13
+1424,915,Flu,Medication,2025-07-04
+1425,445,Flu,Therapy,2025-12-28
+1426,530,Hypertension,Surgery,2025-08-26
+1427,626,Hypertension,Routine Checkup,2025-11-26
+1428,874,Hypertension,Medication,2026-05-01
+1429,999,Hypertension,Therapy,2025-11-24
+1430,522,Asthma,Therapy,2025-08-19
+1431,261,Hypertension,Therapy,2026-02-25
+1432,54,Hypertension,Therapy,2025-12-20
+1433,408,Asthma,Medication,2026-04-26
+1434,811,Diabetes,Surgery,2026-04-14
+1435,177,COVID-19,Therapy,2025-10-31
+1436,866,Diabetes,Therapy,2025-10-26
+1437,346,Diabetes,Surgery,2026-01-04
+1438,903,Hypertension,Therapy,2025-07-30
+1439,522,Hypertension,Surgery,2025-09-07
+1440,45,Hypertension,Routine Checkup,2026-01-14
+1441,764,Diabetes,Surgery,2026-04-02
+1442,753,Diabetes,Surgery,2025-12-28
+1443,805,Diabetes,Routine Checkup,2026-05-28
+1444,4,Asthma,Therapy,2026-03-07
+1445,277,Asthma,Surgery,2025-09-06
+1446,42,COVID-19,Surgery,2025-10-07
+1447,758,Hypertension,Surgery,2026-04-22
+1448,86,Hypertension,Therapy,2026-02-23
+1449,191,COVID-19,Therapy,2026-05-23
+1450,541,Flu,Surgery,2025-09-29
+1451,894,Hypertension,Routine Checkup,2026-01-10
+1452,925,Flu,Therapy,2026-05-04
+1453,88,Hypertension,Routine Checkup,2025-08-18
+1454,188,Hypertension,Medication,2025-09-13
+1455,703,Diabetes,Therapy,2025-12-04
+1456,140,Diabetes,Surgery,2025-10-02
+1457,304,Heart Disease,Routine Checkup,2025-07-24
+1458,634,Heart Disease,Medication,2026-02-07
+1459,519,Asthma,Surgery,2025-08-16
+1460,216,Hypertension,Medication,2026-03-23
+1461,988,Hypertension,Therapy,2026-01-02
+1462,974,Diabetes,Therapy,2026-03-07
+1463,19,Diabetes,Therapy,2025-08-20
+1464,85,Asthma,Surgery,2026-05-13
+1465,795,Heart Disease,Surgery,2025-08-02
+1466,201,Asthma,Surgery,2025-11-22
+1467,71,Hypertension,Therapy,2025-07-30
+1468,993,Hypertension,Routine Checkup,2025-11-10
+1469,443,Hypertension,Surgery,2025-10-26
+1470,14,Flu,Medication,2025-11-28
+1471,301,COVID-19,Routine Checkup,2025-12-22
+1472,574,COVID-19,Surgery,2026-05-07
+1473,932,Hypertension,Routine Checkup,2026-02-27
+1474,125,Asthma,Routine Checkup,2025-10-13
+1475,179,Asthma,Surgery,2025-06-22
+1476,873,Hypertension,Surgery,2025-06-26
+1477,269,Diabetes,Surgery,2025-06-04
+1478,234,Asthma,Routine Checkup,2025-06-25
+1479,532,COVID-19,Therapy,2025-08-15
+1480,522,Asthma,Medication,2025-06-16
+1481,806,Diabetes,Therapy,2025-11-12
+1482,848,Hypertension,Therapy,2025-11-04
+1483,15,Asthma,Routine Checkup,2026-02-07
+1484,300,Diabetes,Surgery,2026-05-23
+1485,200,Hypertension,Medication,2026-04-11
+1486,658,COVID-19,Routine Checkup,2026-04-24
+1487,175,Flu,Routine Checkup,2025-07-11
+1488,927,Asthma,Medication,2026-02-05
+1489,711,Heart Disease,Medication,2025-12-10
+1490,793,Asthma,Therapy,2025-08-30
+1491,249,COVID-19,Medication,2026-02-25
+1492,43,Heart Disease,Medication,2026-02-06
+1493,522,Heart Disease,Medication,2025-10-29
+1494,223,Heart Disease,Therapy,2025-11-03
+1495,854,Heart Disease,Therapy,2026-01-03
+1496,966,Heart Disease,Surgery,2025-09-19
+1497,350,Asthma,Therapy,2025-06-16
+1498,96,Heart Disease,Surgery,2026-04-22
+1499,358,Flu,Therapy,2026-02-10
+1500,885,COVID-19,Routine Checkup,2026-02-26
+1501,922,Hypertension,Medication,2025-09-09
+1502,894,Hypertension,Routine Checkup,2025-09-11
+1503,711,Diabetes,Surgery,2025-11-15
+1504,665,Heart Disease,Therapy,2026-02-22
+1505,317,Diabetes,Routine Checkup,2026-01-25
+1506,875,Asthma,Surgery,2026-01-30
+1507,461,Hypertension,Therapy,2025-10-27
+1508,661,Hypertension,Surgery,2026-01-27
+1509,744,Flu,Medication,2026-02-27
+1510,152,Asthma,Surgery,2026-01-24
+1511,461,Asthma,Routine Checkup,2026-05-18
+1512,211,Flu,Medication,2025-10-14
+1513,25,Hypertension,Medication,2025-12-14
+1514,913,Hypertension,Therapy,2026-02-12
+1515,262,COVID-19,Medication,2026-01-26
+1516,75,COVID-19,Routine Checkup,2026-02-20
+1517,157,Hypertension,Surgery,2025-08-05
+1518,881,COVID-19,Routine Checkup,2025-10-15
+1519,135,Flu,Medication,2025-10-12
+1520,973,Asthma,Routine Checkup,2025-10-14
+1521,604,Asthma,Routine Checkup,2025-10-05
+1522,959,Flu,Therapy,2025-09-03
+1523,824,COVID-19,Routine Checkup,2025-06-05
+1524,276,Heart Disease,Medication,2026-05-14
+1525,624,Diabetes,Therapy,2025-09-07
+1526,777,Diabetes,Routine Checkup,2025-12-20
+1527,828,Heart Disease,Medication,2025-10-10
+1528,490,COVID-19,Surgery,2025-10-14
+1529,659,COVID-19,Medication,2025-10-21
+1530,61,Hypertension,Surgery,2025-08-22
+1531,562,Diabetes,Medication,2025-11-26
+1532,254,Flu,Therapy,2025-09-15
+1533,233,Heart Disease,Therapy,2025-08-26
+1534,643,Hypertension,Routine Checkup,2025-10-08
+1535,744,Asthma,Routine Checkup,2025-11-12
+1536,108,Flu,Medication,2025-06-12
+1537,207,COVID-19,Therapy,2025-06-15
+1538,51,Diabetes,Medication,2026-03-17
+1539,586,Flu,Surgery,2025-07-10
+1540,348,Flu,Routine Checkup,2025-11-06
+1541,513,Flu,Routine Checkup,2025-11-13
+1542,46,Diabetes,Therapy,2025-06-30
+1543,582,Heart Disease,Routine Checkup,2025-12-23
+1544,989,Diabetes,Surgery,2025-07-03
+1545,370,Flu,Therapy,2026-04-13
+1546,726,Diabetes,Surgery,2025-11-05
+1547,227,Diabetes,Routine Checkup,2025-10-09
+1548,512,Heart Disease,Surgery,2025-12-26
+1549,848,Asthma,Medication,2026-03-31
+1550,470,Diabetes,Medication,2026-04-10
+1551,170,Asthma,Therapy,2026-05-27
+1552,162,Flu,Surgery,2026-03-10
+1553,991,COVID-19,Surgery,2025-11-20
+1554,691,Hypertension,Therapy,2026-05-20
+1555,913,Heart Disease,Therapy,2025-07-20
+1556,636,Diabetes,Therapy,2026-01-20
+1557,124,COVID-19,Surgery,2026-01-01
+1558,151,COVID-19,Medication,2026-05-19
+1559,685,COVID-19,Surgery,2026-01-28
+1560,595,Diabetes,Medication,2026-01-14
+1561,794,Hypertension,Routine Checkup,2026-05-03
+1562,253,COVID-19,Therapy,2025-10-11
+1563,785,Asthma,Medication,2025-10-08
+1564,378,Heart Disease,Surgery,2026-05-18
+1565,297,Flu,Surgery,2025-10-04
+1566,944,Hypertension,Surgery,2025-07-06
+1567,673,Heart Disease,Routine Checkup,2025-11-12
+1568,545,Hypertension,Routine Checkup,2025-06-01
+1569,777,Hypertension,Therapy,2025-09-04
+1570,922,Asthma,Therapy,2026-05-22
+1571,532,Asthma,Surgery,2025-06-26
+1572,720,Flu,Medication,2025-10-09
+1573,810,Diabetes,Medication,2025-10-16
+1574,918,COVID-19,Routine Checkup,2025-08-13
+1575,277,Flu,Therapy,2025-12-14
+1576,730,COVID-19,Surgery,2026-04-04
+1577,28,Diabetes,Therapy,2025-08-17
+1578,97,Flu,Surgery,2025-07-20
+1579,920,Flu,Surgery,2026-02-14
+1580,370,Flu,Surgery,2026-01-31
+1581,213,COVID-19,Surgery,2025-07-30
+1582,93,Asthma,Medication,2025-06-20
+1583,784,Hypertension,Medication,2026-03-16
+1584,100,Heart Disease,Surgery,2025-12-13
+1585,959,Asthma,Routine Checkup,2025-06-28
+1586,121,Flu,Medication,2025-07-28
+1587,412,COVID-19,Medication,2026-01-09
+1588,234,Hypertension,Therapy,2025-08-05
+1589,555,Diabetes,Therapy,2026-04-10
+1590,502,Heart Disease,Routine Checkup,2025-11-22
+1591,610,Heart Disease,Medication,2026-04-14
+1592,740,Flu,Therapy,2026-01-17
+1593,140,Heart Disease,Medication,2025-06-14
+1594,25,Hypertension,Routine Checkup,2026-03-31
+1595,894,Heart Disease,Routine Checkup,2026-03-16
+1596,405,Hypertension,Routine Checkup,2025-09-12
+1597,350,Diabetes,Medication,2025-12-09
+1598,167,Flu,Surgery,2025-11-05
+1599,528,Asthma,Routine Checkup,2025-10-23
+1600,824,Hypertension,Routine Checkup,2025-08-17
+1601,416,Heart Disease,Medication,2025-09-18
+1602,72,Asthma,Surgery,2025-11-08
+1603,977,COVID-19,Therapy,2026-05-28
+1604,945,Flu,Therapy,2025-12-24
+1605,125,Diabetes,Medication,2026-05-31
+1606,735,Diabetes,Routine Checkup,2026-05-17
+1607,714,COVID-19,Routine Checkup,2026-01-13
+1608,650,Diabetes,Therapy,2026-04-18
+1609,130,Flu,Routine Checkup,2026-01-19
+1610,672,Heart Disease,Surgery,2026-03-13
+1611,899,COVID-19,Routine Checkup,2026-03-15
+1612,616,Asthma,Surgery,2026-03-09
+1613,744,Heart Disease,Therapy,2026-05-28
+1614,52,COVID-19,Medication,2025-12-17
+1615,210,COVID-19,Medication,2025-11-24
+1616,269,Flu,Surgery,2025-06-11
+1617,135,COVID-19,Routine Checkup,2025-09-10
+1618,548,Flu,Therapy,2025-11-12
+1619,415,COVID-19,Surgery,2026-05-27
+1620,295,COVID-19,Surgery,2025-11-18
+1621,325,Asthma,Therapy,2026-03-19
+1622,463,Heart Disease,Surgery,2025-06-13
+1623,489,Hypertension,Therapy,2025-08-20
+1624,522,Flu,Routine Checkup,2025-11-29
+1625,550,Hypertension,Surgery,2026-04-14
+1626,156,Hypertension,Surgery,2026-05-04
+1627,378,Flu,Surgery,2026-04-07
+1628,1000,Flu,Routine Checkup,2026-05-07
+1629,151,COVID-19,Surgery,2025-09-13
+1630,871,Diabetes,Medication,2026-05-01
+1631,664,Heart Disease,Medication,2025-11-07
+1632,96,Diabetes,Routine Checkup,2025-11-24
+1633,726,Diabetes,Surgery,2026-02-20
+1634,239,Asthma,Routine Checkup,2025-08-20
+1635,476,Heart Disease,Therapy,2026-05-12
+1636,977,Heart Disease,Surgery,2026-05-08
+1637,137,Hypertension,Routine Checkup,2026-01-28
+1638,926,Hypertension,Surgery,2025-11-26
+1639,503,COVID-19,Routine Checkup,2025-08-01
+1640,667,COVID-19,Routine Checkup,2026-04-17
+1641,908,COVID-19,Medication,2025-11-30
+1642,779,Asthma,Medication,2025-12-16
+1643,722,Diabetes,Therapy,2025-11-28
+1644,550,Flu,Surgery,2025-09-05
+1645,48,Heart Disease,Surgery,2026-03-14
+1646,322,Diabetes,Medication,2026-03-11
+1647,102,Heart Disease,Medication,2025-10-08
+1648,113,Heart Disease,Routine Checkup,2025-11-30
+1649,581,Heart Disease,Surgery,2025-09-15
+1650,173,Hypertension,Medication,2026-03-10
+1651,528,Hypertension,Routine Checkup,2026-03-16
+1652,681,Diabetes,Routine Checkup,2026-05-13
+1653,812,COVID-19,Medication,2025-12-13
+1654,988,Diabetes,Therapy,2025-07-08
+1655,553,COVID-19,Surgery,2025-07-09
+1656,243,Hypertension,Medication,2026-05-14
+1657,284,Hypertension,Surgery,2026-05-14
+1658,978,Flu,Medication,2026-01-09
+1659,749,Heart Disease,Routine Checkup,2026-04-27
+1660,224,Heart Disease,Surgery,2025-08-15
+1661,119,COVID-19,Routine Checkup,2026-01-19
+1662,848,Asthma,Surgery,2025-07-31
+1663,187,Flu,Surgery,2025-06-30
+1664,412,Asthma,Medication,2025-09-23
+1665,800,Hypertension,Therapy,2025-11-09
+1666,650,Flu,Routine Checkup,2026-02-20
+1667,886,Hypertension,Surgery,2026-01-15
+1668,159,Diabetes,Medication,2026-02-15
+1669,104,Asthma,Medication,2026-03-11
+1670,936,Diabetes,Surgery,2025-12-05
+1671,763,Flu,Routine Checkup,2025-08-01
+1672,844,Asthma,Routine Checkup,2026-04-08
+1673,132,Asthma,Routine Checkup,2025-07-08
+1674,145,Asthma,Surgery,2025-08-06
+1675,480,Flu,Routine Checkup,2025-07-04
+1676,481,Heart Disease,Medication,2025-08-03
+1677,539,Heart Disease,Therapy,2025-06-30
+1678,639,Hypertension,Therapy,2025-12-27
+1679,599,Diabetes,Routine Checkup,2025-08-07
+1680,80,COVID-19,Therapy,2025-07-22
+1681,451,COVID-19,Routine Checkup,2025-08-31
+1682,801,Flu,Medication,2025-06-21
+1683,720,COVID-19,Therapy,2026-03-10
+1684,16,Flu,Therapy,2025-11-22
+1685,888,Asthma,Surgery,2026-05-01
+1686,781,Heart Disease,Medication,2025-06-15
+1687,384,COVID-19,Medication,2025-11-02
+1688,769,Asthma,Routine Checkup,2025-08-25
+1689,731,Flu,Routine Checkup,2026-04-10
+1690,754,Heart Disease,Therapy,2025-08-04
+1691,732,Diabetes,Surgery,2026-03-10
+1692,524,Flu,Routine Checkup,2026-01-06
+1693,780,Heart Disease,Therapy,2025-10-08
+1694,66,COVID-19,Therapy,2025-11-06
+1695,394,Diabetes,Routine Checkup,2026-05-19
+1696,70,Asthma,Surgery,2026-03-04
+1697,619,Flu,Therapy,2025-08-13
+1698,59,Hypertension,Medication,2026-04-22
+1699,102,Hypertension,Therapy,2025-12-20
+1700,983,Asthma,Surgery,2025-06-03
+1701,559,Asthma,Medication,2026-01-20
+1702,200,Hypertension,Medication,2025-08-22
+1703,64,COVID-19,Medication,2026-03-06
+1704,407,Flu,Surgery,2025-12-09
+1705,976,Asthma,Surgery,2025-12-19
+1706,818,Heart Disease,Surgery,2026-03-29
+1707,660,Heart Disease,Routine Checkup,2026-03-10
+1708,966,Hypertension,Therapy,2025-08-04
+1709,958,Hypertension,Routine Checkup,2026-02-05
+1710,676,Heart Disease,Routine Checkup,2025-11-06
+1711,611,Diabetes,Surgery,2026-04-17
+1712,156,Asthma,Routine Checkup,2025-12-28
+1713,512,Heart Disease,Surgery,2025-10-10
+1714,320,Flu,Surgery,2025-06-02
+1715,778,Flu,Therapy,2026-01-30
+1716,657,COVID-19,Therapy,2025-06-13
+1717,949,COVID-19,Routine Checkup,2025-07-28
+1718,743,Heart Disease,Surgery,2026-03-01
+1719,35,COVID-19,Surgery,2026-02-07
+1720,647,Diabetes,Therapy,2026-04-27
+1721,334,Asthma,Medication,2025-07-11
+1722,184,Hypertension,Therapy,2026-02-18
+1723,780,Asthma,Medication,2025-08-06
+1724,885,Asthma,Therapy,2025-09-25
+1725,464,Flu,Routine Checkup,2026-04-29
+1726,747,Heart Disease,Medication,2026-05-30
+1727,940,Heart Disease,Medication,2026-04-01
+1728,214,Flu,Medication,2025-08-06
+1729,603,COVID-19,Surgery,2026-02-09
+1730,155,Asthma,Medication,2025-11-26
+1731,919,Flu,Medication,2026-03-08
+1732,828,Flu,Therapy,2025-12-21
+1733,223,COVID-19,Routine Checkup,2026-05-14
+1734,330,Flu,Surgery,2025-11-26
+1735,753,Heart Disease,Therapy,2026-03-18
+1736,320,Flu,Routine Checkup,2026-05-10
+1737,392,Heart Disease,Routine Checkup,2025-11-23
+1738,201,COVID-19,Medication,2026-04-15
+1739,141,Diabetes,Therapy,2026-02-08
+1740,465,Hypertension,Medication,2026-03-19
+1741,152,Flu,Routine Checkup,2026-03-27
+1742,304,Diabetes,Medication,2025-09-01
+1743,54,Heart Disease,Routine Checkup,2025-06-22
+1744,688,Flu,Routine Checkup,2026-02-22
+1745,544,Flu,Surgery,2025-07-10
+1746,662,Diabetes,Routine Checkup,2025-07-28
+1747,882,Hypertension,Surgery,2025-06-17
+1748,170,Hypertension,Medication,2025-07-07
+1749,993,Diabetes,Medication,2025-06-02
+1750,526,Hypertension,Therapy,2026-04-22
+1751,33,Hypertension,Medication,2025-10-17
+1752,279,Asthma,Therapy,2026-05-18
+1753,685,Hypertension,Therapy,2026-05-02
+1754,459,COVID-19,Medication,2025-09-06
+1755,133,Heart Disease,Medication,2026-02-03
+1756,182,COVID-19,Surgery,2025-12-20
+1757,698,COVID-19,Routine Checkup,2025-06-23
+1758,180,Heart Disease,Therapy,2026-01-07
+1759,716,Heart Disease,Surgery,2026-05-06
+1760,779,COVID-19,Routine Checkup,2025-07-19
+1761,151,Diabetes,Medication,2025-11-04
+1762,223,Heart Disease,Routine Checkup,2026-05-19
+1763,217,Asthma,Therapy,2025-06-23
+1764,106,Heart Disease,Routine Checkup,2025-10-12
+1765,315,Heart Disease,Routine Checkup,2025-07-26
+1766,468,Diabetes,Surgery,2025-09-05
+1767,334,Asthma,Routine Checkup,2025-12-03
+1768,901,Heart Disease,Medication,2025-09-16
+1769,695,COVID-19,Routine Checkup,2025-07-21
+1770,73,Hypertension,Routine Checkup,2025-09-20
+1771,97,Heart Disease,Routine Checkup,2026-01-03
+1772,38,Diabetes,Surgery,2026-02-26
+1773,371,Hypertension,Routine Checkup,2026-05-22
+1774,144,Asthma,Surgery,2025-11-30
+1775,471,Diabetes,Medication,2026-01-19
+1776,31,Flu,Routine Checkup,2025-10-10
+1777,220,Diabetes,Surgery,2026-05-16
+1778,556,Hypertension,Routine Checkup,2026-01-28
+1779,950,COVID-19,Medication,2025-12-02
+1780,352,COVID-19,Medication,2025-06-01
+1781,759,Heart Disease,Routine Checkup,2026-04-29
+1782,91,Hypertension,Medication,2026-05-11
+1783,623,Asthma,Therapy,2026-02-12
+1784,710,Diabetes,Therapy,2025-08-01
+1785,391,Diabetes,Surgery,2025-09-03
+1786,458,Heart Disease,Routine Checkup,2025-09-19
+1787,146,Heart Disease,Medication,2025-06-18
+1788,934,COVID-19,Therapy,2026-02-05
+1789,307,Hypertension,Therapy,2025-11-15
+1790,671,Diabetes,Surgery,2026-04-11
+1791,744,Flu,Routine Checkup,2026-01-30
+1792,54,Asthma,Routine Checkup,2025-08-31
+1793,118,Flu,Therapy,2025-07-03
+1794,441,Heart Disease,Routine Checkup,2026-03-30
+1795,926,Heart Disease,Routine Checkup,2026-02-07
+1796,538,Flu,Medication,2026-03-26
+1797,366,Asthma,Medication,2025-06-26
+1798,647,Diabetes,Surgery,2025-11-30
+1799,766,Flu,Routine Checkup,2026-03-30
+1800,36,Asthma,Therapy,2025-10-25
+1801,881,Heart Disease,Routine Checkup,2025-06-30
+1802,933,Hypertension,Routine Checkup,2025-11-27
+1803,288,Flu,Surgery,2026-05-30
+1804,885,Heart Disease,Routine Checkup,2025-12-23
+1805,180,Diabetes,Therapy,2026-05-17
+1806,731,Hypertension,Surgery,2025-08-20
+1807,373,Flu,Therapy,2025-10-06
+1808,813,Heart Disease,Therapy,2025-06-18
+1809,535,Heart Disease,Surgery,2026-01-20
+1810,768,Hypertension,Routine Checkup,2026-05-31
+1811,435,Heart Disease,Routine Checkup,2026-01-15
+1812,493,Heart Disease,Surgery,2026-03-27
+1813,944,Diabetes,Therapy,2026-02-10
+1814,742,Asthma,Surgery,2025-08-14
+1815,192,Diabetes,Routine Checkup,2025-10-16
+1816,398,Hypertension,Surgery,2025-10-28
+1817,641,Heart Disease,Surgery,2025-10-05
+1818,945,Asthma,Therapy,2026-05-29
+1819,547,Heart Disease,Routine Checkup,2025-08-13
+1820,133,COVID-19,Routine Checkup,2025-07-02
+1821,675,COVID-19,Surgery,2026-01-29
+1822,356,Asthma,Surgery,2026-02-01
+1823,752,Hypertension,Surgery,2025-07-15
+1824,426,Diabetes,Therapy,2025-09-13
+1825,308,Diabetes,Medication,2025-08-28
+1826,517,Flu,Therapy,2025-10-23
+1827,729,Diabetes,Routine Checkup,2025-12-05
+1828,522,Heart Disease,Surgery,2025-12-24
+1829,348,Heart Disease,Medication,2025-10-14
+1830,376,Asthma,Medication,2026-04-05
+1831,469,Flu,Routine Checkup,2026-03-14
+1832,233,COVID-19,Routine Checkup,2026-01-21
+1833,429,Flu,Surgery,2026-02-28
+1834,596,Hypertension,Therapy,2025-12-17
+1835,746,COVID-19,Therapy,2025-06-20
+1836,465,Heart Disease,Surgery,2025-06-21
+1837,66,Asthma,Routine Checkup,2025-12-05
+1838,251,Flu,Surgery,2026-02-01
+1839,763,Heart Disease,Therapy,2025-09-09
+1840,385,Heart Disease,Medication,2025-07-29
+1841,535,Flu,Medication,2025-06-07
+1842,977,Heart Disease,Medication,2025-07-01
+1843,730,COVID-19,Medication,2026-05-27
+1844,89,Hypertension,Surgery,2026-01-09
+1845,308,Heart Disease,Therapy,2026-02-25
+1846,377,Heart Disease,Medication,2025-10-26
+1847,223,Diabetes,Routine Checkup,2026-03-26
+1848,978,COVID-19,Medication,2025-11-11
+1849,168,Heart Disease,Therapy,2025-08-12
+1850,897,Hypertension,Medication,2026-01-07
+1851,124,Hypertension,Surgery,2026-04-02
+1852,164,COVID-19,Therapy,2025-11-28
+1853,353,COVID-19,Therapy,2025-09-09
+1854,803,Heart Disease,Medication,2026-04-03
+1855,917,Asthma,Therapy,2026-02-17
+1856,508,Hypertension,Medication,2026-05-30
+1857,953,Diabetes,Routine Checkup,2025-09-08
+1858,287,Asthma,Surgery,2025-08-27
+1859,961,Flu,Surgery,2025-07-15
+1860,530,Flu,Medication,2026-03-30
+1861,638,Hypertension,Routine Checkup,2025-07-24
+1862,673,COVID-19,Routine Checkup,2026-03-10
+1863,612,Hypertension,Therapy,2025-11-09
+1864,307,Hypertension,Routine Checkup,2025-08-10
+1865,210,Asthma,Therapy,2025-11-25
+1866,153,Hypertension,Routine Checkup,2026-01-14
+1867,928,Heart Disease,Therapy,2026-01-11
+1868,593,Hypertension,Routine Checkup,2026-03-22
+1869,956,Flu,Surgery,2026-05-20
+1870,469,Diabetes,Therapy,2026-01-21
+1871,75,COVID-19,Routine Checkup,2026-05-16
+1872,113,Hypertension,Surgery,2026-04-14
+1873,162,Hypertension,Medication,2026-05-02
+1874,839,Heart Disease,Routine Checkup,2025-09-07
+1875,182,Heart Disease,Therapy,2025-11-16
+1876,47,Hypertension,Therapy,2025-11-28
+1877,919,Asthma,Routine Checkup,2025-06-02
+1878,851,Flu,Therapy,2026-04-12
+1879,138,Diabetes,Routine Checkup,2025-06-05
+1880,115,Heart Disease,Surgery,2025-12-25
+1881,563,Flu,Surgery,2025-07-03
+1882,405,Hypertension,Routine Checkup,2026-05-07
+1883,22,Diabetes,Medication,2026-03-05
+1884,279,Flu,Routine Checkup,2025-12-12
+1885,887,Flu,Medication,2025-06-21
+1886,698,Asthma,Therapy,2026-02-21
+1887,785,Flu,Surgery,2026-05-19
+1888,659,Asthma,Therapy,2025-09-29
+1889,416,Asthma,Surgery,2025-06-24
+1890,193,Diabetes,Therapy,2026-02-15
+1891,523,Hypertension,Medication,2026-03-31
+1892,942,COVID-19,Routine Checkup,2026-04-06
+1893,347,Heart Disease,Routine Checkup,2026-03-07
+1894,722,COVID-19,Routine Checkup,2025-12-23
+1895,29,Asthma,Surgery,2026-04-21
+1896,331,COVID-19,Surgery,2025-12-24
+1897,308,Asthma,Medication,2026-04-17
+1898,818,Asthma,Therapy,2026-03-18
+1899,613,Diabetes,Surgery,2025-07-06
+1900,597,Heart Disease,Routine Checkup,2026-04-08
+1901,860,Heart Disease,Therapy,2026-04-11
+1902,879,Asthma,Surgery,2025-12-12
+1903,959,Heart Disease,Therapy,2025-07-12
+1904,770,Asthma,Routine Checkup,2025-11-07
+1905,224,Heart Disease,Medication,2025-09-28
+1906,882,Asthma,Therapy,2025-08-09
+1907,289,COVID-19,Therapy,2026-05-17
+1908,872,Diabetes,Medication,2025-08-23
+1909,841,Hypertension,Surgery,2026-03-12
+1910,411,Hypertension,Surgery,2025-12-22
+1911,483,Hypertension,Therapy,2025-09-20
+1912,595,Flu,Therapy,2025-08-20
+1913,776,COVID-19,Medication,2025-07-28
+1914,211,COVID-19,Surgery,2025-12-28
+1915,816,Diabetes,Surgery,2025-12-06
+1916,828,Asthma,Medication,2026-04-04
+1917,772,Asthma,Surgery,2026-01-25
+1918,444,Heart Disease,Medication,2025-11-02
+1919,880,Diabetes,Medication,2025-11-24
+1920,125,Asthma,Surgery,2025-06-18
+1921,954,Diabetes,Routine Checkup,2025-09-11
+1922,421,Hypertension,Medication,2025-12-18
+1923,840,Asthma,Therapy,2025-06-10
+1924,312,Asthma,Therapy,2026-01-31
+1925,89,Flu,Surgery,2026-01-09
+1926,580,COVID-19,Routine Checkup,2025-10-23
+1927,854,COVID-19,Routine Checkup,2025-11-29
+1928,6,COVID-19,Medication,2025-08-21
+1929,583,Asthma,Medication,2025-06-16
+1930,54,Asthma,Therapy,2025-07-26
+1931,755,Heart Disease,Surgery,2025-06-27
+1932,341,COVID-19,Routine Checkup,2026-04-10
+1933,355,Hypertension,Routine Checkup,2025-10-30
+1934,216,COVID-19,Routine Checkup,2025-09-07
+1935,783,Flu,Surgery,2025-10-12
+1936,897,Asthma,Surgery,2025-12-19
+1937,756,Heart Disease,Therapy,2025-11-06
+1938,832,Flu,Therapy,2025-09-20
+1939,247,Heart Disease,Surgery,2026-03-27
+1940,299,COVID-19,Surgery,2025-07-05
+1941,504,Asthma,Routine Checkup,2025-08-20
+1942,332,Hypertension,Routine Checkup,2026-04-10
+1943,248,COVID-19,Routine Checkup,2025-08-25
+1944,582,COVID-19,Medication,2025-11-05
+1945,537,Asthma,Surgery,2026-03-20
+1946,305,Diabetes,Surgery,2025-06-21
+1947,796,Flu,Surgery,2026-04-28
+1948,20,Diabetes,Medication,2026-01-07
+1949,280,Heart Disease,Surgery,2025-10-04
+1950,640,COVID-19,Surgery,2025-09-15
+1951,702,Asthma,Routine Checkup,2025-07-05
+1952,104,Flu,Medication,2026-04-11
+1953,174,Hypertension,Surgery,2025-09-24
+1954,77,Diabetes,Surgery,2026-02-08
+1955,449,Heart Disease,Medication,2026-03-16
+1956,177,Hypertension,Routine Checkup,2026-03-20
+1957,162,Diabetes,Therapy,2025-07-21
+1958,877,Heart Disease,Routine Checkup,2026-04-21
+1959,634,Heart Disease,Surgery,2026-05-18
+1960,32,Asthma,Routine Checkup,2026-02-12
+1961,311,Flu,Therapy,2025-06-20
+1962,568,Flu,Therapy,2025-12-13
+1963,52,COVID-19,Medication,2026-01-16
+1964,281,Diabetes,Surgery,2025-10-31
+1965,656,COVID-19,Routine Checkup,2026-01-17
+1966,910,Diabetes,Therapy,2025-10-16
+1967,648,Heart Disease,Surgery,2025-12-23
+1968,90,COVID-19,Therapy,2025-11-10
+1969,656,Asthma,Routine Checkup,2025-06-28
+1970,15,Hypertension,Medication,2026-03-01
+1971,422,Asthma,Medication,2025-07-02
+1972,325,Asthma,Therapy,2026-02-21
+1973,368,Diabetes,Surgery,2025-06-20
+1974,836,Flu,Therapy,2026-04-26
+1975,82,Flu,Surgery,2025-06-23
+1976,492,Hypertension,Routine Checkup,2025-07-10
+1977,144,Asthma,Routine Checkup,2026-02-07
+1978,733,Heart Disease,Surgery,2026-05-18
+1979,796,Hypertension,Routine Checkup,2025-10-23
+1980,54,Asthma,Surgery,2026-03-22
+1981,759,Asthma,Medication,2026-01-19
+1982,545,Diabetes,Medication,2026-04-28
+1983,248,COVID-19,Medication,2025-06-04
+1984,18,Flu,Routine Checkup,2025-06-16
+1985,73,Diabetes,Routine Checkup,2026-05-16
+1986,843,Asthma,Routine Checkup,2026-04-09
+1987,503,Flu,Therapy,2026-05-22
+1988,839,Hypertension,Routine Checkup,2025-07-03
+1989,191,Diabetes,Medication,2026-01-01
+1990,842,Heart Disease,Routine Checkup,2025-06-25
+1991,675,Hypertension,Medication,2026-05-26
+1992,544,Hypertension,Routine Checkup,2026-01-25
+1993,700,COVID-19,Medication,2025-12-01
+1994,763,Diabetes,Surgery,2026-01-22
+1995,426,Asthma,Routine Checkup,2025-10-10
+1996,441,Diabetes,Therapy,2026-02-21
+1997,947,Heart Disease,Surgery,2026-02-09
+1998,84,Diabetes,Routine Checkup,2025-08-06
+1999,522,Hypertension,Surgery,2026-03-09
+2000,472,COVID-19,Surgery,2026-02-08
+2001,226,Diabetes,Therapy,2025-06-01
+2002,603,Flu,Surgery,2025-08-21
+2003,798,Heart Disease,Routine Checkup,2025-12-22
+2004,94,Asthma,Medication,2025-09-13
+2005,437,COVID-19,Medication,2025-12-28
+2006,733,Heart Disease,Medication,2026-03-23
+2007,874,Heart Disease,Surgery,2025-06-11
+2008,423,Diabetes,Surgery,2025-07-29
+2009,748,Flu,Routine Checkup,2025-08-31
+2010,959,Hypertension,Routine Checkup,2025-12-20
+2011,928,Flu,Routine Checkup,2026-04-22
+2012,283,Asthma,Surgery,2025-11-09
+2013,698,Asthma,Therapy,2026-03-05
+2014,912,Hypertension,Therapy,2025-10-18
+2015,355,Heart Disease,Routine Checkup,2025-12-18
+2016,764,COVID-19,Therapy,2026-04-19
+2017,156,Asthma,Surgery,2025-12-04
+2018,792,Asthma,Therapy,2026-05-04
+2019,757,Flu,Therapy,2026-01-25
+2020,893,Heart Disease,Therapy,2025-07-21
+2021,858,Asthma,Surgery,2026-04-23
+2022,103,Flu,Therapy,2026-01-21
+2023,10,Hypertension,Surgery,2025-07-18
+2024,821,Heart Disease,Medication,2026-03-12
+2025,220,Hypertension,Routine Checkup,2025-07-02
+2026,431,Asthma,Medication,2025-06-25
+2027,330,Flu,Routine Checkup,2025-08-06
+2028,456,Diabetes,Medication,2026-01-15
+2029,546,COVID-19,Medication,2025-10-04
+2030,788,Heart Disease,Medication,2026-04-27
+2031,422,Hypertension,Medication,2025-12-30
+2032,543,Flu,Routine Checkup,2026-04-05
+2033,967,Hypertension,Medication,2025-10-26
+2034,358,Hypertension,Therapy,2025-06-10
+2035,996,Hypertension,Medication,2025-09-26
+2036,698,Heart Disease,Routine Checkup,2025-10-23
+2037,148,Diabetes,Therapy,2025-07-03
+2038,627,Flu,Surgery,2025-11-25
+2039,963,Asthma,Therapy,2025-07-03
+2040,52,Diabetes,Medication,2026-01-19
+2041,583,Diabetes,Routine Checkup,2026-01-17
+2042,653,Hypertension,Therapy,2026-02-02
+2043,297,Heart Disease,Surgery,2025-09-08
+2044,718,Hypertension,Surgery,2025-10-08
+2045,283,COVID-19,Surgery,2025-12-08
+2046,505,Heart Disease,Therapy,2025-12-14
+2047,38,Flu,Routine Checkup,2025-06-01
+2048,193,Diabetes,Medication,2025-07-19
+2049,611,Diabetes,Routine Checkup,2025-10-12
+2050,357,Heart Disease,Medication,2026-03-17
+2051,448,Flu,Routine Checkup,2026-05-05
+2052,195,Flu,Surgery,2026-02-17
+2053,300,Diabetes,Therapy,2025-12-15
+2054,768,Flu,Surgery,2026-02-25
+2055,412,Flu,Routine Checkup,2026-01-16
+2056,37,COVID-19,Therapy,2025-06-21
+2057,950,Diabetes,Routine Checkup,2025-07-26
+2058,336,Hypertension,Surgery,2025-12-18
+2059,417,COVID-19,Surgery,2025-09-09
+2060,682,COVID-19,Routine Checkup,2025-08-23
+2061,664,Hypertension,Routine Checkup,2026-02-07
+2062,729,Hypertension,Therapy,2025-10-06
+2063,990,Asthma,Medication,2026-04-19
+2064,591,COVID-19,Surgery,2025-08-19
+2065,328,COVID-19,Surgery,2025-07-02
+2066,545,Asthma,Medication,2025-06-24
+2067,543,Asthma,Therapy,2025-08-01
+2068,12,COVID-19,Routine Checkup,2025-06-27
+2069,861,COVID-19,Medication,2025-06-23
+2070,619,Hypertension,Routine Checkup,2026-05-17
+2071,3,Heart Disease,Surgery,2026-01-10
+2072,534,COVID-19,Medication,2025-09-22
+2073,445,COVID-19,Medication,2026-01-03
+2074,197,Diabetes,Surgery,2026-03-14
+2075,705,Asthma,Routine Checkup,2025-07-08
+2076,117,Hypertension,Therapy,2025-10-28
+2077,703,COVID-19,Therapy,2026-03-23
+2078,261,Asthma,Therapy,2025-07-19
+2079,417,Flu,Medication,2026-02-11
+2080,452,Heart Disease,Routine Checkup,2026-04-05
+2081,895,Heart Disease,Surgery,2026-02-16
+2082,387,Flu,Medication,2026-03-02
+2083,835,COVID-19,Routine Checkup,2026-01-16
+2084,979,Asthma,Surgery,2026-03-04
+2085,761,Heart Disease,Routine Checkup,2026-03-03
+2086,714,COVID-19,Medication,2026-05-08
+2087,834,Asthma,Medication,2026-01-13
+2088,370,Hypertension,Surgery,2026-05-14
+2089,181,Heart Disease,Therapy,2026-02-28
+2090,452,Hypertension,Therapy,2026-05-16
+2091,991,Hypertension,Surgery,2025-07-24
+2092,446,Hypertension,Routine Checkup,2025-08-30
+2093,305,Asthma,Routine Checkup,2026-04-24
+2094,178,Heart Disease,Therapy,2025-12-14
+2095,170,Heart Disease,Routine Checkup,2025-08-07
+2096,90,Diabetes,Routine Checkup,2026-01-27
+2097,192,COVID-19,Medication,2026-05-12
+2098,877,Heart Disease,Surgery,2026-04-20
+2099,865,Diabetes,Routine Checkup,2026-03-12
+2100,686,Asthma,Surgery,2026-03-11
+2101,202,Flu,Therapy,2025-09-03
+2102,687,COVID-19,Medication,2025-07-31
+2103,147,Diabetes,Surgery,2025-11-12
+2104,281,Asthma,Surgery,2026-03-16
+2105,706,Hypertension,Medication,2025-07-26
+2106,852,Hypertension,Surgery,2025-08-05
+2107,770,Asthma,Routine Checkup,2026-05-09
+2108,639,Hypertension,Routine Checkup,2026-02-27
+2109,50,Diabetes,Surgery,2025-11-22
+2110,126,Diabetes,Routine Checkup,2026-04-17
+2111,424,Hypertension,Medication,2025-12-11
+2112,948,Asthma,Therapy,2026-04-14
+2113,808,Heart Disease,Surgery,2025-10-18
+2114,643,Diabetes,Therapy,2026-02-25
+2115,105,Asthma,Medication,2025-07-09
+2116,387,Flu,Medication,2025-12-20
+2117,741,Heart Disease,Therapy,2025-12-26
+2118,196,COVID-19,Therapy,2025-07-16
+2119,988,Flu,Routine Checkup,2025-11-09
+2120,623,COVID-19,Routine Checkup,2026-03-10
+2121,75,Diabetes,Surgery,2025-12-12
+2122,262,Flu,Surgery,2026-02-17
+2123,530,COVID-19,Medication,2026-04-14
+2124,721,Hypertension,Medication,2025-07-26
+2125,424,Flu,Routine Checkup,2026-05-13
+2126,408,Flu,Therapy,2026-03-17
+2127,526,Flu,Surgery,2026-04-16
+2128,410,Heart Disease,Routine Checkup,2025-07-18
+2129,562,Heart Disease,Surgery,2025-06-08
+2130,202,Diabetes,Routine Checkup,2025-08-10
+2131,454,Heart Disease,Medication,2026-04-18
+2132,648,Heart Disease,Routine Checkup,2025-12-27
+2133,538,Hypertension,Surgery,2025-09-24
+2134,401,COVID-19,Therapy,2025-11-24
+2135,714,Hypertension,Routine Checkup,2025-07-21
+2136,51,Asthma,Therapy,2025-08-29
+2137,865,Diabetes,Routine Checkup,2025-06-02
+2138,986,COVID-19,Surgery,2025-11-11
+2139,838,Diabetes,Routine Checkup,2025-12-31
+2140,132,Hypertension,Therapy,2025-09-15
+2141,557,Asthma,Surgery,2026-04-22
+2142,30,Hypertension,Surgery,2025-09-03
+2143,362,Heart Disease,Surgery,2025-10-10
+2144,844,Hypertension,Routine Checkup,2025-08-24
+2145,708,COVID-19,Therapy,2026-02-16
+2146,775,Heart Disease,Therapy,2026-05-03
+2147,369,Flu,Medication,2026-02-24
+2148,393,Heart Disease,Surgery,2026-05-27
+2149,334,Flu,Medication,2026-05-12
+2150,201,Asthma,Surgery,2026-02-22
+2151,858,Hypertension,Therapy,2026-05-13
+2152,709,Heart Disease,Therapy,2026-05-10
+2153,719,Flu,Surgery,2026-05-12
+2154,538,Diabetes,Surgery,2026-02-01
+2155,502,Hypertension,Medication,2025-12-12
+2156,164,Asthma,Surgery,2026-01-21
+2157,298,Hypertension,Therapy,2026-06-01
+2158,997,Diabetes,Therapy,2026-02-05
+2159,485,Diabetes,Therapy,2026-02-26
+2160,258,Diabetes,Therapy,2025-09-25
+2161,517,Asthma,Surgery,2026-01-28
+2162,351,Hypertension,Therapy,2026-02-12
+2163,249,Asthma,Medication,2026-01-07
+2164,299,COVID-19,Surgery,2025-09-26
+2165,622,Heart Disease,Routine Checkup,2025-09-20
+2166,713,Asthma,Surgery,2025-08-28
+2167,997,Diabetes,Surgery,2025-07-31
+2168,472,Hypertension,Therapy,2026-01-11
+2169,90,Asthma,Routine Checkup,2026-04-05
+2170,653,Asthma,Therapy,2025-07-28
+2171,807,Hypertension,Routine Checkup,2026-03-05
+2172,932,Hypertension,Surgery,2025-09-16
+2173,511,Hypertension,Therapy,2025-11-09
+2174,523,Flu,Routine Checkup,2026-02-28
+2175,879,Asthma,Routine Checkup,2025-06-19
+2176,886,Flu,Routine Checkup,2026-01-15
+2177,91,COVID-19,Surgery,2025-09-28
+2178,317,Asthma,Routine Checkup,2026-03-31
+2179,287,Flu,Therapy,2026-01-05
+2180,359,Flu,Routine Checkup,2026-02-09
+2181,327,Hypertension,Medication,2025-07-29
+2182,15,Hypertension,Routine Checkup,2025-12-23
+2183,911,COVID-19,Therapy,2026-02-14
+2184,384,Hypertension,Routine Checkup,2026-05-19
+2185,877,Heart Disease,Medication,2025-07-23
+2186,299,Diabetes,Medication,2025-12-15
+2187,482,Flu,Medication,2026-03-14
+2188,528,Diabetes,Surgery,2026-04-28
+2189,251,Flu,Surgery,2025-12-05
+2190,445,COVID-19,Medication,2025-10-05
+2191,245,Flu,Surgery,2025-09-27
+2192,633,Asthma,Surgery,2025-08-06
+2193,49,Asthma,Surgery,2026-03-15
+2194,4,Heart Disease,Therapy,2025-08-22
+2195,337,Diabetes,Medication,2026-04-27
+2196,275,Heart Disease,Routine Checkup,2026-02-28
+2197,816,Hypertension,Therapy,2026-04-22
+2198,427,COVID-19,Therapy,2025-12-01
+2199,49,Hypertension,Surgery,2026-02-26
+2200,633,Diabetes,Medication,2025-06-24
+2201,343,Hypertension,Medication,2025-11-10
+2202,494,Heart Disease,Routine Checkup,2025-06-30
+2203,723,Flu,Surgery,2026-02-23
+2204,237,Heart Disease,Medication,2026-03-22
+2205,280,COVID-19,Medication,2025-09-12
+2206,40,Diabetes,Medication,2025-06-14
+2207,772,Diabetes,Therapy,2025-11-26
+2208,784,Diabetes,Routine Checkup,2026-04-10
+2209,542,Flu,Therapy,2025-10-26
+2210,866,Asthma,Surgery,2026-01-21
+2211,177,Diabetes,Medication,2026-01-28
+2212,832,COVID-19,Routine Checkup,2025-11-12
+2213,228,Asthma,Therapy,2025-09-09
+2214,602,Heart Disease,Surgery,2026-02-14
+2215,949,Asthma,Routine Checkup,2025-09-21
+2216,361,Hypertension,Routine Checkup,2025-06-24
+2217,433,COVID-19,Routine Checkup,2026-01-17
+2218,689,Heart Disease,Therapy,2026-02-20
+2219,697,Hypertension,Routine Checkup,2026-03-09
+2220,514,Asthma,Medication,2026-05-16
+2221,700,Diabetes,Routine Checkup,2025-08-21
+2222,947,Hypertension,Medication,2025-07-24
+2223,96,COVID-19,Medication,2026-03-03
+2224,168,Heart Disease,Surgery,2025-10-03
+2225,842,Heart Disease,Routine Checkup,2026-01-08
+2226,746,Hypertension,Routine Checkup,2026-05-07
+2227,756,Hypertension,Therapy,2026-02-06
+2228,833,Heart Disease,Therapy,2026-03-13
+2229,701,Heart Disease,Medication,2026-05-25
+2230,418,Flu,Therapy,2025-09-29
+2231,237,Heart Disease,Medication,2025-09-02
+2232,891,Heart Disease,Routine Checkup,2025-07-16
+2233,393,Heart Disease,Surgery,2025-09-18
+2234,289,Flu,Surgery,2025-08-30
+2235,695,Diabetes,Therapy,2026-05-22
+2236,569,Asthma,Surgery,2026-01-22
+2237,26,Flu,Routine Checkup,2026-05-04
+2238,220,Flu,Surgery,2026-03-02
+2239,575,Flu,Medication,2025-07-04
+2240,123,Diabetes,Therapy,2025-06-02
+2241,951,COVID-19,Surgery,2026-03-16
+2242,571,Asthma,Routine Checkup,2026-05-04
+2243,873,Heart Disease,Surgery,2026-03-02
+2244,403,Flu,Medication,2026-03-10
+2245,67,Diabetes,Medication,2025-12-29
+2246,177,Flu,Surgery,2025-10-14
+2247,453,Flu,Medication,2025-10-12
+2248,513,Diabetes,Medication,2025-11-27
+2249,620,COVID-19,Therapy,2026-05-08
+2250,819,Asthma,Medication,2025-09-09
+2251,437,Hypertension,Routine Checkup,2025-09-09
+2252,63,Heart Disease,Surgery,2026-04-29
+2253,961,Flu,Routine Checkup,2025-07-26
+2254,849,Hypertension,Medication,2025-07-01
+2255,654,Diabetes,Medication,2026-01-09
+2256,381,Heart Disease,Routine Checkup,2026-03-07
+2257,759,Flu,Routine Checkup,2026-04-01
+2258,431,Heart Disease,Routine Checkup,2025-07-14
+2259,544,Heart Disease,Routine Checkup,2026-05-10
+2260,96,Flu,Surgery,2025-12-07
+2261,571,Hypertension,Routine Checkup,2025-10-20
+2262,985,Flu,Medication,2025-10-16
+2263,245,Diabetes,Surgery,2026-03-06
+2264,75,Heart Disease,Routine Checkup,2025-09-21
+2265,327,COVID-19,Routine Checkup,2026-05-03
+2266,574,COVID-19,Therapy,2026-02-01
+2267,35,Flu,Therapy,2025-12-26
+2268,570,Heart Disease,Routine Checkup,2025-12-17
+2269,852,Heart Disease,Therapy,2025-06-30
+2270,136,Asthma,Therapy,2026-04-15
+2271,694,COVID-19,Routine Checkup,2026-05-18
+2272,780,Diabetes,Therapy,2026-02-28
+2273,136,Asthma,Routine Checkup,2025-12-28
+2274,945,Hypertension,Medication,2025-06-22
+2275,329,Asthma,Medication,2026-01-02
+2276,287,Asthma,Routine Checkup,2025-09-14
+2277,307,Heart Disease,Routine Checkup,2026-02-11
+2278,24,Diabetes,Surgery,2025-10-11
+2279,248,Diabetes,Therapy,2026-05-11
+2280,906,Flu,Therapy,2025-08-03
+2281,728,COVID-19,Surgery,2025-12-30
+2282,699,Hypertension,Medication,2026-02-05
+2283,213,Heart Disease,Therapy,2026-03-16
+2284,46,Asthma,Surgery,2026-01-31
+2285,598,Heart Disease,Surgery,2025-08-09
+2286,268,COVID-19,Routine Checkup,2025-12-30
+2287,696,Asthma,Therapy,2026-05-07
+2288,727,COVID-19,Therapy,2025-12-21
+2289,389,Heart Disease,Medication,2025-09-17
+2290,671,COVID-19,Surgery,2025-11-30
+2291,775,Flu,Surgery,2026-05-30
+2292,985,Heart Disease,Surgery,2026-02-14
+2293,885,Diabetes,Therapy,2025-09-01
+2294,312,Hypertension,Therapy,2025-07-09
+2295,539,Asthma,Therapy,2025-10-10
+2296,993,Diabetes,Routine Checkup,2025-08-26
+2297,502,COVID-19,Medication,2025-06-15
+2298,290,COVID-19,Surgery,2026-04-29
+2299,98,Asthma,Surgery,2025-12-22
+2300,403,Asthma,Surgery,2025-07-14
+2301,476,Heart Disease,Medication,2025-11-11
+2302,83,Heart Disease,Surgery,2026-02-22
+2303,523,Diabetes,Therapy,2026-01-18
+2304,518,Diabetes,Routine Checkup,2026-05-11
+2305,72,Asthma,Routine Checkup,2026-04-07
+2306,447,Diabetes,Medication,2025-10-01
+2307,797,COVID-19,Medication,2026-02-19
+2308,815,Asthma,Surgery,2026-03-19
+2309,565,COVID-19,Routine Checkup,2026-03-16
+2310,708,Diabetes,Therapy,2026-02-15
+2311,738,COVID-19,Therapy,2025-06-28
+2312,440,Diabetes,Therapy,2026-01-04
+2313,742,Diabetes,Therapy,2025-08-25
+2314,270,Asthma,Routine Checkup,2025-12-16
+2315,602,Asthma,Routine Checkup,2025-06-04
+2316,345,Flu,Routine Checkup,2025-12-06
+2317,374,Heart Disease,Therapy,2025-09-22
+2318,874,COVID-19,Surgery,2025-12-25
+2319,592,Diabetes,Routine Checkup,2025-08-24
+2320,509,Asthma,Surgery,2026-02-09
+2321,680,Asthma,Surgery,2025-06-24
+2322,397,Diabetes,Routine Checkup,2025-07-03
+2323,167,Heart Disease,Routine Checkup,2026-02-02
+2324,209,Hypertension,Routine Checkup,2026-01-16
+2325,782,Heart Disease,Therapy,2026-03-08
+2326,453,COVID-19,Surgery,2025-09-15
+2327,303,Flu,Routine Checkup,2026-04-02
+2328,148,Heart Disease,Surgery,2025-11-19
+2329,175,Diabetes,Surgery,2025-07-08
+2330,975,Heart Disease,Therapy,2026-03-23
+2331,274,Flu,Surgery,2026-03-10
+2332,485,Heart Disease,Surgery,2025-11-03
+2333,652,COVID-19,Therapy,2026-06-01
+2334,580,Asthma,Medication,2026-02-14
+2335,286,COVID-19,Therapy,2025-06-05
+2336,236,Diabetes,Therapy,2025-09-05
+2337,287,Flu,Routine Checkup,2026-01-13
+2338,245,Flu,Routine Checkup,2026-02-08
+2339,718,Hypertension,Surgery,2025-09-06
+2340,644,Flu,Surgery,2026-04-24
+2341,794,COVID-19,Surgery,2026-03-28
+2342,901,Flu,Medication,2025-10-07
+2343,975,Heart Disease,Medication,2025-11-14
+2344,961,COVID-19,Therapy,2025-06-11
+2345,390,Heart Disease,Surgery,2026-01-12
+2346,209,Hypertension,Surgery,2026-02-11
+2347,569,Hypertension,Routine Checkup,2025-06-07
+2348,826,Flu,Surgery,2025-10-11
+2349,509,Flu,Surgery,2026-03-02
+2350,252,Flu,Routine Checkup,2025-09-18
+2351,39,COVID-19,Medication,2026-04-18
+2352,378,Heart Disease,Routine Checkup,2026-05-13
+2353,403,Diabetes,Medication,2025-06-18
+2354,404,Diabetes,Routine Checkup,2025-09-15
+2355,315,Hypertension,Therapy,2026-02-06
+2356,738,Diabetes,Surgery,2025-10-05
+2357,628,Diabetes,Therapy,2025-10-23
+2358,488,Asthma,Therapy,2025-07-04
+2359,291,Hypertension,Therapy,2026-01-01
+2360,386,COVID-19,Therapy,2026-04-21
+2361,698,COVID-19,Surgery,2025-08-29
+2362,231,Heart Disease,Routine Checkup,2025-08-28
+2363,49,Flu,Surgery,2025-07-03
+2364,634,Diabetes,Medication,2025-11-30
+2365,235,COVID-19,Medication,2025-12-26
+2366,181,Asthma,Therapy,2026-04-21
+2367,573,Diabetes,Surgery,2025-12-07
+2368,544,Asthma,Therapy,2025-11-08
+2369,368,Diabetes,Therapy,2025-09-13
+2370,250,Hypertension,Therapy,2026-04-06
+2371,569,COVID-19,Medication,2026-02-19
+2372,305,Heart Disease,Therapy,2025-12-29
+2373,82,COVID-19,Routine Checkup,2025-07-05
+2374,887,Asthma,Medication,2025-11-05
+2375,19,Asthma,Surgery,2026-05-06
+2376,682,Flu,Routine Checkup,2025-07-20
+2377,909,Heart Disease,Therapy,2026-01-18
+2378,783,Asthma,Surgery,2025-11-08
+2379,702,Hypertension,Therapy,2026-03-19
+2380,51,Hypertension,Surgery,2025-07-12
+2381,934,Hypertension,Routine Checkup,2025-09-27
+2382,68,Asthma,Medication,2026-02-04
+2383,968,Asthma,Surgery,2025-10-13
+2384,144,Diabetes,Routine Checkup,2026-03-24
+2385,565,Asthma,Medication,2026-04-26
+2386,580,Heart Disease,Routine Checkup,2025-09-28
+2387,948,Diabetes,Medication,2025-11-10
+2388,142,Hypertension,Therapy,2025-09-30
+2389,90,COVID-19,Routine Checkup,2026-01-20
+2390,241,COVID-19,Surgery,2026-03-27
+2391,646,COVID-19,Routine Checkup,2025-11-09
+2392,985,Asthma,Medication,2026-03-16
+2393,559,Flu,Medication,2026-04-17
+2394,429,Flu,Medication,2025-10-10
+2395,61,COVID-19,Therapy,2025-07-11
+2396,220,Asthma,Routine Checkup,2026-03-19
+2397,172,Diabetes,Routine Checkup,2025-10-11
+2398,604,Flu,Routine Checkup,2025-08-12
+2399,953,Diabetes,Medication,2025-10-29
+2400,870,Diabetes,Surgery,2025-06-22
+2401,243,Flu,Routine Checkup,2025-12-22
+2402,972,Hypertension,Routine Checkup,2026-03-28
+2403,393,Flu,Routine Checkup,2026-01-29
+2404,376,COVID-19,Therapy,2026-01-12
+2405,856,Diabetes,Routine Checkup,2025-10-17
+2406,593,Diabetes,Therapy,2025-06-26
+2407,306,Hypertension,Therapy,2026-03-03
+2408,496,Asthma,Routine Checkup,2025-11-10
+2409,344,COVID-19,Therapy,2025-10-22
+2410,378,Flu,Surgery,2026-05-14
+2411,183,Hypertension,Surgery,2025-12-13
+2412,571,Asthma,Therapy,2025-08-21
+2413,107,Heart Disease,Routine Checkup,2026-03-01
+2414,815,Hypertension,Routine Checkup,2025-11-14
+2415,642,Heart Disease,Surgery,2025-06-13
+2416,567,Diabetes,Routine Checkup,2025-06-01
+2417,627,Flu,Surgery,2025-06-21
+2418,82,Diabetes,Therapy,2026-01-14
+2419,703,COVID-19,Routine Checkup,2026-02-25
+2420,563,Asthma,Medication,2026-02-18
+2421,361,Flu,Therapy,2026-03-25
+2422,374,Hypertension,Therapy,2025-08-06
+2423,471,Flu,Therapy,2025-09-19
+2424,297,Hypertension,Surgery,2025-12-03
+2425,927,Heart Disease,Routine Checkup,2025-12-31
+2426,707,Hypertension,Surgery,2026-04-17
+2427,338,Asthma,Routine Checkup,2025-10-31
+2428,620,Flu,Routine Checkup,2026-01-15
+2429,849,Flu,Surgery,2025-09-21
+2430,505,COVID-19,Routine Checkup,2025-08-21
+2431,279,Hypertension,Surgery,2026-05-10
+2432,551,Hypertension,Therapy,2025-08-20
+2433,111,COVID-19,Surgery,2025-09-14
+2434,603,Diabetes,Medication,2025-06-09
+2435,159,Flu,Medication,2025-12-13
+2436,391,Hypertension,Therapy,2025-11-16
+2437,243,COVID-19,Therapy,2025-06-10
+2438,194,Flu,Therapy,2025-09-18
+2439,909,Asthma,Surgery,2026-01-25
+2440,165,COVID-19,Therapy,2026-03-20
+2441,909,Hypertension,Routine Checkup,2026-01-03
+2442,95,Asthma,Routine Checkup,2025-09-05
+2443,484,Asthma,Surgery,2026-04-08
+2444,314,Flu,Routine Checkup,2026-04-28
+2445,587,Flu,Routine Checkup,2025-07-30
+2446,30,Diabetes,Surgery,2025-07-20
+2447,232,Diabetes,Surgery,2026-02-14
+2448,52,Asthma,Therapy,2025-07-06
+2449,726,Heart Disease,Surgery,2026-01-21
+2450,585,Heart Disease,Therapy,2025-07-18
+2451,247,Diabetes,Medication,2026-02-12
+2452,881,Asthma,Routine Checkup,2025-07-06
+2453,877,Heart Disease,Medication,2025-12-16
+2454,179,Heart Disease,Surgery,2025-12-10
+2455,416,Flu,Routine Checkup,2026-02-08
+2456,295,Diabetes,Routine Checkup,2026-05-28
+2457,948,Diabetes,Medication,2025-08-01
+2458,517,Asthma,Surgery,2026-05-07
+2459,887,Diabetes,Therapy,2025-08-11
+2460,377,Asthma,Medication,2025-07-08
+2461,965,Diabetes,Routine Checkup,2026-03-11
+2462,823,Diabetes,Surgery,2025-11-03
+2463,615,Flu,Medication,2025-11-29
+2464,408,Hypertension,Medication,2025-06-17
+2465,717,Diabetes,Routine Checkup,2025-09-25
+2466,685,Asthma,Routine Checkup,2025-09-22
+2467,515,Flu,Surgery,2026-02-02
+2468,570,Asthma,Routine Checkup,2026-04-07
+2469,627,COVID-19,Medication,2025-08-06
+2470,826,Heart Disease,Surgery,2025-08-25
+2471,577,Flu,Routine Checkup,2025-10-24
+2472,657,Diabetes,Medication,2025-10-26
+2473,670,Heart Disease,Medication,2026-03-22
+2474,570,Heart Disease,Therapy,2026-02-22
+2475,737,Asthma,Routine Checkup,2025-11-19
+2476,668,Diabetes,Medication,2025-07-21
+2477,545,Heart Disease,Surgery,2026-02-05
+2478,244,Heart Disease,Routine Checkup,2026-03-11
+2479,666,Diabetes,Surgery,2026-06-01
+2480,273,Heart Disease,Routine Checkup,2025-12-18
+2481,965,Heart Disease,Medication,2025-08-19
+2482,288,Asthma,Therapy,2025-06-25
+2483,977,COVID-19,Therapy,2026-05-08
+2484,213,COVID-19,Routine Checkup,2026-03-10
+2485,234,Heart Disease,Therapy,2026-01-04
+2486,460,COVID-19,Routine Checkup,2025-12-26
+2487,742,Heart Disease,Therapy,2025-06-07
+2488,272,Heart Disease,Routine Checkup,2026-03-13
+2489,640,COVID-19,Surgery,2026-05-06
+2490,240,Flu,Routine Checkup,2025-06-08
+2491,186,COVID-19,Medication,2026-03-15
+2492,623,Asthma,Therapy,2025-10-01
+2493,459,Hypertension,Routine Checkup,2025-10-25
+2494,507,Asthma,Medication,2026-05-01
+2495,815,COVID-19,Routine Checkup,2025-07-04
+2496,758,COVID-19,Medication,2026-01-22
+2497,2,Hypertension,Medication,2026-04-08
+2498,224,Hypertension,Therapy,2025-10-29
+2499,695,COVID-19,Therapy,2025-10-20
+2500,993,COVID-19,Medication,2025-10-06
+2501,621,Heart Disease,Medication,2025-06-23
+2502,983,Heart Disease,Surgery,2026-02-22
+2503,181,Diabetes,Medication,2026-05-02
+2504,150,COVID-19,Routine Checkup,2026-02-21
+2505,913,Diabetes,Surgery,2026-04-16
+2506,91,Heart Disease,Therapy,2026-02-07
+2507,605,Diabetes,Surgery,2025-11-20
+2508,12,Heart Disease,Routine Checkup,2025-10-03
+2509,391,Diabetes,Medication,2026-04-20
+2510,707,Heart Disease,Routine Checkup,2025-10-01
+2511,406,Heart Disease,Medication,2026-05-05
+2512,189,Heart Disease,Therapy,2025-08-19
+2513,656,COVID-19,Surgery,2025-06-03
+2514,603,Flu,Surgery,2025-10-26
+2515,135,Hypertension,Routine Checkup,2025-07-21
+2516,375,Asthma,Routine Checkup,2025-08-28
+2517,489,Flu,Therapy,2026-03-16
+2518,209,Heart Disease,Surgery,2025-11-07
+2519,826,Hypertension,Therapy,2025-10-15
+2520,320,Asthma,Medication,2025-12-12
+2521,780,COVID-19,Routine Checkup,2025-12-18
+2522,64,COVID-19,Routine Checkup,2025-12-05
+2523,657,Heart Disease,Routine Checkup,2025-08-14
+2524,426,Diabetes,Therapy,2025-12-19
+2525,829,Heart Disease,Medication,2026-04-08
+2526,235,COVID-19,Surgery,2026-05-17
+2527,698,Diabetes,Surgery,2025-09-06
+2528,990,Hypertension,Surgery,2025-11-04
+2529,825,Diabetes,Therapy,2026-02-25
+2530,309,Hypertension,Surgery,2025-11-10
+2531,664,Diabetes,Surgery,2025-12-12
+2532,238,Flu,Surgery,2025-11-29
+2533,174,Diabetes,Therapy,2025-10-09
+2534,647,Asthma,Routine Checkup,2025-09-20
+2535,590,Heart Disease,Medication,2025-12-01
+2536,396,COVID-19,Routine Checkup,2026-03-28
+2537,664,Heart Disease,Surgery,2026-03-18
+2538,516,Diabetes,Routine Checkup,2026-02-12
+2539,473,Heart Disease,Medication,2026-04-11
+2540,426,COVID-19,Therapy,2025-08-24
+2541,891,Heart Disease,Therapy,2025-06-18
+2542,16,Asthma,Surgery,2025-08-01
+2543,657,Hypertension,Therapy,2025-12-08
+2544,994,Flu,Therapy,2026-02-09
+2545,841,Asthma,Surgery,2025-06-28
+2546,565,Flu,Routine Checkup,2026-01-18
+2547,714,Hypertension,Therapy,2025-12-30
+2548,579,Flu,Routine Checkup,2025-08-28
+2549,976,Diabetes,Routine Checkup,2025-07-05
+2550,672,Asthma,Therapy,2025-12-31
+2551,580,COVID-19,Medication,2025-08-04
+2552,815,Hypertension,Therapy,2026-04-16
+2553,597,Flu,Medication,2026-01-14
+2554,39,Asthma,Surgery,2025-06-27
+2555,953,Flu,Surgery,2025-12-20
+2556,909,Diabetes,Therapy,2026-03-06
+2557,183,Asthma,Surgery,2026-05-08
+2558,59,Diabetes,Routine Checkup,2026-01-05
+2559,61,Flu,Medication,2025-09-09
+2560,186,Hypertension,Therapy,2026-01-10
+2561,984,COVID-19,Medication,2026-04-11
+2562,297,Heart Disease,Routine Checkup,2025-11-01
+2563,834,Flu,Routine Checkup,2025-09-16
+2564,135,Heart Disease,Surgery,2025-09-07
+2565,87,COVID-19,Medication,2025-11-17
+2566,102,Hypertension,Routine Checkup,2025-10-24
+2567,182,Hypertension,Therapy,2026-03-18
+2568,300,Asthma,Surgery,2025-11-23
+2569,435,COVID-19,Surgery,2025-11-17
+2570,722,Flu,Medication,2025-12-09
+2571,105,Diabetes,Therapy,2025-07-17
+2572,412,Heart Disease,Surgery,2025-09-08
+2573,851,COVID-19,Routine Checkup,2025-08-07
+2574,498,COVID-19,Medication,2025-11-18
+2575,7,Diabetes,Therapy,2025-10-10
+2576,492,Flu,Therapy,2026-05-21
+2577,733,Heart Disease,Medication,2025-07-10
+2578,629,COVID-19,Routine Checkup,2026-05-03
+2579,795,COVID-19,Therapy,2025-09-11
+2580,822,Asthma,Medication,2025-12-12
+2581,556,Hypertension,Routine Checkup,2025-09-14
+2582,395,COVID-19,Surgery,2025-11-14
+2583,482,Asthma,Medication,2025-11-29
+2584,984,Diabetes,Surgery,2025-08-24
+2585,488,Diabetes,Therapy,2026-02-17
+2586,766,Heart Disease,Medication,2025-09-25
+2587,547,Heart Disease,Routine Checkup,2025-06-12
+2588,319,Hypertension,Medication,2025-10-20
+2589,546,Asthma,Surgery,2025-06-23
+2590,340,Heart Disease,Routine Checkup,2026-01-01
+2591,133,COVID-19,Routine Checkup,2026-03-26
+2592,326,Hypertension,Routine Checkup,2025-09-03
+2593,25,Heart Disease,Surgery,2025-07-07
+2594,261,Asthma,Therapy,2025-06-13
+2595,391,Diabetes,Therapy,2025-11-21
+2596,758,Heart Disease,Therapy,2025-08-31
+2597,663,Heart Disease,Surgery,2025-06-19
+2598,780,Asthma,Therapy,2026-02-27
+2599,510,Heart Disease,Surgery,2025-06-24
+2600,288,Hypertension,Routine Checkup,2026-05-08
+2601,67,Asthma,Medication,2025-06-27
+2602,409,Asthma,Surgery,2026-02-16
+2603,774,COVID-19,Therapy,2025-11-19
+2604,414,Diabetes,Therapy,2025-07-25
+2605,525,Diabetes,Routine Checkup,2026-02-18
+2606,804,COVID-19,Therapy,2025-08-16
+2607,415,Hypertension,Therapy,2025-08-25
+2608,33,COVID-19,Medication,2026-04-14
+2609,435,Flu,Medication,2025-08-18
+2610,858,COVID-19,Routine Checkup,2025-09-10
+2611,444,Flu,Medication,2025-07-29
+2612,733,COVID-19,Medication,2025-10-02
+2613,558,Heart Disease,Routine Checkup,2026-05-24
+2614,489,Diabetes,Medication,2025-12-27
+2615,840,COVID-19,Routine Checkup,2025-11-13
+2616,347,Heart Disease,Surgery,2026-05-19
+2617,345,Diabetes,Medication,2025-11-21
+2618,394,Flu,Surgery,2025-12-15
+2619,311,Hypertension,Medication,2026-04-25
+2620,556,Heart Disease,Therapy,2025-09-22
+2621,206,Heart Disease,Therapy,2026-01-28
+2622,91,Heart Disease,Routine Checkup,2025-09-26
+2623,916,Hypertension,Routine Checkup,2025-10-08
+2624,15,Diabetes,Medication,2026-04-06
+2625,116,Flu,Therapy,2025-11-21
+2626,518,Hypertension,Therapy,2026-02-22
+2627,866,Hypertension,Routine Checkup,2026-03-27
+2628,145,Heart Disease,Therapy,2026-04-14
+2629,463,Hypertension,Surgery,2025-07-31
+2630,225,Hypertension,Medication,2025-07-27
+2631,275,Asthma,Routine Checkup,2025-09-24
+2632,347,Asthma,Surgery,2026-01-14
+2633,95,Flu,Medication,2026-05-12
+2634,66,Diabetes,Medication,2026-01-25
+2635,918,Asthma,Routine Checkup,2025-10-12
+2636,592,Asthma,Routine Checkup,2025-08-05
+2637,468,Flu,Surgery,2026-03-08
+2638,24,Diabetes,Routine Checkup,2025-10-20
+2639,748,Hypertension,Routine Checkup,2025-12-11
+2640,481,Flu,Routine Checkup,2025-06-08
+2641,922,Hypertension,Routine Checkup,2026-04-28
+2642,329,COVID-19,Surgery,2026-05-21
+2643,412,Asthma,Therapy,2026-03-06
+2644,379,Asthma,Surgery,2026-02-14
+2645,513,Hypertension,Medication,2026-04-16
+2646,489,Heart Disease,Medication,2025-11-24
+2647,261,Diabetes,Medication,2026-05-30
+2648,193,Flu,Routine Checkup,2025-08-21
+2649,336,COVID-19,Routine Checkup,2026-05-27
+2650,148,Flu,Medication,2025-09-03
+2651,763,Asthma,Medication,2026-04-06
+2652,658,Hypertension,Routine Checkup,2026-04-26
+2653,852,Hypertension,Routine Checkup,2025-10-23
+2654,176,Flu,Medication,2026-01-12
+2655,164,Diabetes,Medication,2025-10-21
+2656,838,Asthma,Surgery,2025-12-12
+2657,101,Diabetes,Surgery,2025-11-13
+2658,977,Flu,Routine Checkup,2025-09-19
+2659,950,COVID-19,Therapy,2025-09-16
+2660,952,COVID-19,Routine Checkup,2025-10-30
+2661,224,Flu,Medication,2025-09-15
+2662,274,Asthma,Therapy,2025-09-02
+2663,241,Heart Disease,Routine Checkup,2026-05-15
+2664,766,Diabetes,Medication,2026-01-08
+2665,254,Heart Disease,Therapy,2025-12-11
+2666,255,Heart Disease,Medication,2025-08-11
+2667,133,Heart Disease,Therapy,2025-08-20
+2668,207,Asthma,Therapy,2026-03-17
+2669,311,COVID-19,Routine Checkup,2026-04-02
+2670,453,COVID-19,Medication,2025-10-09
+2671,581,Hypertension,Surgery,2025-10-09
+2672,443,Hypertension,Surgery,2025-12-06
+2673,376,COVID-19,Therapy,2025-06-17
+2674,897,Diabetes,Surgery,2026-02-17
+2675,559,COVID-19,Medication,2025-10-24
+2676,732,Diabetes,Medication,2025-06-05
+2677,780,Hypertension,Therapy,2026-05-27
+2678,329,Asthma,Therapy,2026-05-01
+2679,389,Hypertension,Surgery,2025-08-23
+2680,867,Diabetes,Surgery,2026-01-17
+2681,794,Hypertension,Surgery,2026-03-01
+2682,456,COVID-19,Surgery,2025-12-07
+2683,718,Asthma,Therapy,2026-02-01
+2684,239,Heart Disease,Routine Checkup,2025-08-01
+2685,714,Flu,Medication,2025-07-29
+2686,722,Diabetes,Routine Checkup,2025-12-06
+2687,735,Asthma,Surgery,2025-10-07
+2688,301,Asthma,Surgery,2025-11-03
+2689,610,Diabetes,Surgery,2025-06-18
+2690,983,Asthma,Surgery,2025-11-22
+2691,334,Hypertension,Routine Checkup,2025-10-03
+2692,140,Heart Disease,Therapy,2025-07-31
+2693,90,Diabetes,Routine Checkup,2025-08-21
+2694,183,Heart Disease,Surgery,2025-09-07
+2695,722,Hypertension,Routine Checkup,2026-05-15
+2696,508,Flu,Surgery,2025-07-01
+2697,416,Hypertension,Medication,2025-12-28
+2698,49,COVID-19,Surgery,2026-03-04
+2699,661,Flu,Therapy,2025-10-31
+2700,719,Heart Disease,Routine Checkup,2025-12-20
+2701,352,COVID-19,Therapy,2026-02-17
+2702,509,Hypertension,Medication,2025-07-20
+2703,918,Heart Disease,Routine Checkup,2026-02-13
+2704,152,Diabetes,Therapy,2025-12-11
+2705,630,Heart Disease,Therapy,2025-08-03
+2706,588,COVID-19,Therapy,2025-07-02
+2707,370,COVID-19,Surgery,2025-12-12
+2708,727,Diabetes,Therapy,2025-11-21
+2709,56,Diabetes,Medication,2025-08-30
+2710,689,COVID-19,Therapy,2026-05-16
+2711,642,Asthma,Medication,2025-09-22
+2712,965,Diabetes,Therapy,2026-03-04
+2713,318,Hypertension,Surgery,2025-08-14
+2714,262,Hypertension,Surgery,2025-10-10
+2715,843,Asthma,Medication,2026-04-05
+2716,86,Flu,Therapy,2025-06-17
+2717,6,Hypertension,Surgery,2026-04-10
+2718,609,Hypertension,Medication,2025-07-23
+2719,384,Diabetes,Medication,2026-02-10
+2720,232,Flu,Surgery,2026-05-03
+2721,38,Flu,Surgery,2026-01-27
+2722,154,Heart Disease,Routine Checkup,2026-05-28
+2723,824,Flu,Medication,2025-06-23
+2724,714,Flu,Therapy,2026-05-27
+2725,198,Hypertension,Routine Checkup,2025-10-11
+2726,662,Flu,Routine Checkup,2026-05-14
+2727,28,Asthma,Surgery,2026-05-02
+2728,521,Hypertension,Routine Checkup,2026-04-22
+2729,353,COVID-19,Surgery,2026-05-07
+2730,126,COVID-19,Medication,2025-11-22
+2731,145,Asthma,Surgery,2026-05-01
+2732,776,Heart Disease,Surgery,2025-09-30
+2733,149,Asthma,Routine Checkup,2025-12-30
+2734,286,COVID-19,Medication,2026-03-22
+2735,465,Flu,Routine Checkup,2025-06-20
+2736,916,Asthma,Routine Checkup,2025-09-21
+2737,448,Heart Disease,Surgery,2026-05-26
+2738,85,Heart Disease,Routine Checkup,2025-09-28
+2739,151,Asthma,Therapy,2026-04-30
+2740,738,Flu,Therapy,2026-01-29
+2741,188,Asthma,Surgery,2025-08-25
+2742,7,Asthma,Medication,2025-12-22
+2743,433,COVID-19,Surgery,2025-11-18
+2744,228,Heart Disease,Surgery,2025-12-29
+2745,562,Hypertension,Routine Checkup,2025-06-02
+2746,642,Diabetes,Surgery,2025-07-19
+2747,884,Diabetes,Routine Checkup,2025-06-19
+2748,497,COVID-19,Therapy,2026-01-21
+2749,235,Hypertension,Medication,2026-01-03
+2750,807,Flu,Therapy,2026-03-24
+2751,526,COVID-19,Therapy,2025-08-07
+2752,886,Heart Disease,Routine Checkup,2026-04-26
+2753,400,Heart Disease,Surgery,2026-01-06
+2754,181,Asthma,Therapy,2025-12-27
+2755,241,COVID-19,Routine Checkup,2026-01-06
+2756,512,Flu,Medication,2025-08-04
+2757,689,Diabetes,Routine Checkup,2025-08-03
+2758,437,Heart Disease,Therapy,2026-02-07
+2759,304,Heart Disease,Therapy,2025-09-11
+2760,640,Hypertension,Medication,2026-03-06
+2761,124,COVID-19,Therapy,2025-08-14
+2762,131,Flu,Therapy,2025-09-24
+2763,679,Flu,Therapy,2025-06-02
+2764,312,Hypertension,Medication,2026-04-24
+2765,810,Heart Disease,Routine Checkup,2025-06-24
+2766,26,Diabetes,Medication,2025-06-17
+2767,609,Diabetes,Surgery,2026-05-15
+2768,591,Asthma,Therapy,2026-02-07
+2769,549,COVID-19,Therapy,2026-01-17
+2770,998,Heart Disease,Medication,2026-01-04
+2771,231,Flu,Therapy,2026-03-27
+2772,341,Heart Disease,Medication,2026-02-23
+2773,984,Diabetes,Therapy,2025-10-17
+2774,429,Flu,Medication,2025-07-09
+2775,455,Heart Disease,Surgery,2025-12-16
+2776,226,Flu,Therapy,2026-05-27
+2777,272,Flu,Therapy,2025-08-19
+2778,762,Asthma,Medication,2025-09-11
+2779,323,Heart Disease,Medication,2025-09-08
+2780,31,COVID-19,Surgery,2025-09-23
+2781,949,COVID-19,Therapy,2026-01-26
+2782,421,Diabetes,Therapy,2025-07-22
+2783,923,Hypertension,Surgery,2025-10-30
+2784,383,Hypertension,Routine Checkup,2025-08-21
+2785,245,Asthma,Surgery,2026-03-03
+2786,703,Asthma,Medication,2026-01-24
+2787,598,Hypertension,Routine Checkup,2026-02-22
+2788,262,Flu,Routine Checkup,2025-07-28
+2789,668,Diabetes,Therapy,2025-10-30
+2790,202,Diabetes,Surgery,2025-09-26
+2791,161,Hypertension,Medication,2026-02-16
+2792,398,Flu,Surgery,2025-06-15
+2793,630,Asthma,Surgery,2025-11-10
+2794,976,Flu,Medication,2026-01-26
+2795,25,COVID-19,Medication,2026-04-03
+2796,834,Diabetes,Routine Checkup,2025-10-09
+2797,451,Hypertension,Medication,2026-04-10
+2798,401,Flu,Surgery,2026-03-31
+2799,493,Asthma,Therapy,2026-01-30
+2800,134,Flu,Medication,2025-12-11
+2801,957,Asthma,Routine Checkup,2025-09-29
+2802,793,Heart Disease,Routine Checkup,2025-11-06
+2803,74,Flu,Therapy,2025-10-14
+2804,802,Diabetes,Therapy,2025-10-18
+2805,115,Hypertension,Therapy,2026-04-08
+2806,296,Hypertension,Routine Checkup,2025-08-27
+2807,313,Diabetes,Surgery,2026-05-26
+2808,143,Diabetes,Routine Checkup,2026-03-31
+2809,917,Asthma,Surgery,2026-04-09
+2810,214,Hypertension,Medication,2026-05-30
+2811,265,Heart Disease,Surgery,2025-06-10
+2812,970,Flu,Therapy,2026-04-20
+2813,20,Asthma,Routine Checkup,2026-05-04
+2814,102,Heart Disease,Medication,2025-08-26
+2815,393,Diabetes,Routine Checkup,2025-06-15
+2816,876,Flu,Medication,2026-05-25
+2817,470,Diabetes,Routine Checkup,2026-01-19
+2818,30,COVID-19,Therapy,2026-03-20
+2819,52,Heart Disease,Surgery,2026-01-08
+2820,296,Flu,Routine Checkup,2025-08-14
+2821,82,Diabetes,Medication,2026-05-06
+2822,301,COVID-19,Routine Checkup,2025-09-20
+2823,755,Flu,Surgery,2025-07-23
+2824,834,Diabetes,Medication,2025-08-04
+2825,972,Flu,Surgery,2026-05-06
+2826,563,Flu,Surgery,2026-01-14
+2827,708,Diabetes,Surgery,2025-11-20
+2828,263,Diabetes,Therapy,2026-05-29
+2829,117,COVID-19,Therapy,2025-06-17
+2830,571,Diabetes,Medication,2025-06-30
+2831,496,Asthma,Therapy,2026-04-21
+2832,17,COVID-19,Medication,2025-07-04
+2833,969,COVID-19,Therapy,2025-06-18
+2834,607,Asthma,Surgery,2026-02-05
+2835,781,Flu,Medication,2025-12-25
+2836,498,Heart Disease,Routine Checkup,2026-02-04
+2837,431,Asthma,Medication,2026-04-27
+2838,383,Asthma,Routine Checkup,2026-01-06
+2839,156,Flu,Therapy,2025-08-26
+2840,68,COVID-19,Medication,2025-12-30
+2841,623,Diabetes,Medication,2025-09-03
+2842,327,Asthma,Therapy,2025-09-24
+2843,833,Asthma,Therapy,2025-06-28
+2844,638,COVID-19,Surgery,2025-12-26
+2845,757,Hypertension,Routine Checkup,2025-10-23
+2846,194,Flu,Medication,2026-05-26
+2847,255,Heart Disease,Surgery,2025-09-25
+2848,401,Diabetes,Routine Checkup,2025-10-17
+2849,939,COVID-19,Therapy,2025-07-13
+2850,881,COVID-19,Therapy,2026-01-30
+2851,937,Flu,Routine Checkup,2025-11-23
+2852,141,Heart Disease,Therapy,2026-02-12
+2853,110,Flu,Therapy,2025-08-23
+2854,196,Flu,Medication,2025-10-19
+2855,183,Hypertension,Routine Checkup,2025-10-06
+2856,957,COVID-19,Therapy,2026-02-28
+2857,725,Diabetes,Surgery,2025-08-29
+2858,125,Asthma,Routine Checkup,2025-06-16
+2859,943,Asthma,Surgery,2025-07-09
+2860,785,Heart Disease,Medication,2025-06-13
+2861,235,Heart Disease,Routine Checkup,2026-02-20
+2862,749,Heart Disease,Surgery,2026-02-02
+2863,596,Heart Disease,Routine Checkup,2025-10-18
+2864,981,Hypertension,Therapy,2025-09-15
+2865,617,COVID-19,Surgery,2026-03-02
+2866,497,Hypertension,Surgery,2026-01-11
+2867,926,COVID-19,Therapy,2026-04-14
+2868,958,COVID-19,Surgery,2026-05-24
+2869,393,Hypertension,Medication,2026-03-01
+2870,965,COVID-19,Therapy,2025-08-26
+2871,888,Hypertension,Routine Checkup,2026-05-22
+2872,552,Heart Disease,Routine Checkup,2025-06-02
+2873,119,Heart Disease,Surgery,2025-10-06
+2874,662,Diabetes,Surgery,2025-08-28
+2875,908,Heart Disease,Therapy,2026-05-05
+2876,350,Heart Disease,Medication,2025-12-27
+2877,58,Asthma,Surgery,2025-06-10
+2878,586,Asthma,Routine Checkup,2025-11-22
+2879,749,Diabetes,Medication,2025-10-11
+2880,692,COVID-19,Therapy,2025-10-21
+2881,461,Flu,Routine Checkup,2026-02-01
+2882,593,Hypertension,Medication,2025-08-30
+2883,519,COVID-19,Therapy,2025-09-23
+2884,557,COVID-19,Medication,2026-05-14
+2885,262,Asthma,Surgery,2026-03-25
+2886,135,Diabetes,Therapy,2025-10-20
+2887,344,Flu,Routine Checkup,2025-06-27
+2888,698,Flu,Surgery,2025-06-28
+2889,282,Diabetes,Therapy,2025-09-08
+2890,64,Asthma,Surgery,2026-03-21
+2891,130,Heart Disease,Routine Checkup,2025-11-10
+2892,165,Diabetes,Surgery,2026-02-13
+2893,502,Heart Disease,Surgery,2025-09-03
+2894,240,Asthma,Therapy,2025-07-08
+2895,105,Heart Disease,Routine Checkup,2025-09-08
+2896,62,Hypertension,Therapy,2025-12-25
+2897,536,Flu,Surgery,2025-07-19
+2898,918,COVID-19,Surgery,2025-06-16
+2899,641,Hypertension,Therapy,2026-01-10
+2900,954,Heart Disease,Medication,2025-10-07
+2901,250,Flu,Surgery,2025-11-07
+2902,738,Hypertension,Routine Checkup,2025-10-18
+2903,872,Flu,Routine Checkup,2025-11-03
+2904,300,Flu,Surgery,2025-12-19
+2905,953,COVID-19,Surgery,2025-10-18
+2906,444,Heart Disease,Routine Checkup,2025-07-17
+2907,303,Flu,Surgery,2025-07-11
+2908,185,Flu,Surgery,2025-12-03
+2909,710,Hypertension,Medication,2025-09-27
+2910,54,Heart Disease,Surgery,2025-06-27
+2911,586,COVID-19,Therapy,2026-02-28
+2912,995,COVID-19,Medication,2025-07-15
+2913,109,Heart Disease,Therapy,2025-06-14
+2914,85,Flu,Surgery,2026-03-21
+2915,80,COVID-19,Medication,2025-08-24
+2916,225,Heart Disease,Routine Checkup,2025-11-03
+2917,583,Flu,Surgery,2026-04-29
+2918,27,Asthma,Surgery,2026-01-16
+2919,665,COVID-19,Medication,2025-10-16
+2920,757,Asthma,Medication,2026-01-27
+2921,33,COVID-19,Therapy,2025-10-18
+2922,862,COVID-19,Surgery,2026-05-08
+2923,526,Flu,Routine Checkup,2025-12-13
+2924,818,Heart Disease,Therapy,2026-03-28
+2925,80,Flu,Medication,2026-04-27
+2926,219,Heart Disease,Routine Checkup,2025-06-30
+2927,70,Asthma,Therapy,2026-03-13
+2928,994,Flu,Surgery,2025-08-10
+2929,861,Heart Disease,Surgery,2026-01-20
+2930,676,Diabetes,Surgery,2025-06-21
+2931,48,Asthma,Surgery,2025-07-23
+2932,674,Flu,Therapy,2026-02-17
+2933,495,Hypertension,Medication,2026-02-18
+2934,795,Hypertension,Routine Checkup,2026-04-22
+2935,723,Flu,Routine Checkup,2025-06-24
+2936,17,Hypertension,Medication,2026-05-24
+2937,571,Hypertension,Therapy,2026-04-18
+2938,775,Heart Disease,Therapy,2026-05-19
+2939,519,Asthma,Routine Checkup,2025-12-30
+2940,761,Flu,Surgery,2025-10-31
+2941,877,Hypertension,Surgery,2026-02-11
+2942,141,Heart Disease,Therapy,2025-07-20
+2943,457,Hypertension,Surgery,2025-06-20
+2944,429,Flu,Routine Checkup,2026-04-12
+2945,752,Heart Disease,Medication,2026-05-04
+2946,749,COVID-19,Surgery,2025-12-25
+2947,237,Hypertension,Routine Checkup,2025-10-19
+2948,641,Hypertension,Medication,2025-06-26
+2949,19,COVID-19,Routine Checkup,2025-09-16
+2950,673,Asthma,Medication,2026-04-05
+2951,381,Diabetes,Surgery,2026-03-21
+2952,842,Heart Disease,Medication,2026-02-05
+2953,864,Hypertension,Therapy,2025-06-19
+2954,939,Heart Disease,Therapy,2026-05-11
+2955,502,Diabetes,Surgery,2025-11-14
+2956,43,Heart Disease,Routine Checkup,2026-01-15
+2957,258,Flu,Surgery,2025-06-27
+2958,33,Diabetes,Surgery,2025-06-22
+2959,388,Heart Disease,Surgery,2026-04-01
+2960,608,COVID-19,Routine Checkup,2025-12-14
+2961,709,Diabetes,Routine Checkup,2025-12-27
+2962,766,Heart Disease,Medication,2025-10-29
+2963,104,Heart Disease,Therapy,2025-10-10
+2964,943,Diabetes,Therapy,2025-09-12
+2965,741,Asthma,Therapy,2025-07-21
+2966,973,Flu,Routine Checkup,2025-09-04
+2967,138,COVID-19,Routine Checkup,2026-04-06
+2968,420,COVID-19,Surgery,2025-06-22
+2969,336,Asthma,Routine Checkup,2025-11-08
+2970,790,Hypertension,Surgery,2026-01-24
+2971,737,Hypertension,Therapy,2025-11-09
+2972,459,Flu,Surgery,2025-12-27
+2973,291,Flu,Surgery,2026-03-25
+2974,636,COVID-19,Medication,2025-07-20
+2975,102,Diabetes,Surgery,2025-12-11
+2976,855,Asthma,Surgery,2025-10-27
+2977,921,COVID-19,Surgery,2025-07-28
+2978,839,COVID-19,Routine Checkup,2025-12-15
+2979,259,Diabetes,Therapy,2025-06-23
+2980,168,COVID-19,Medication,2025-06-23
+2981,865,Hypertension,Surgery,2025-07-02
+2982,751,Hypertension,Routine Checkup,2025-07-26
+2983,583,COVID-19,Medication,2026-02-19
+2984,947,COVID-19,Therapy,2025-09-29
+2985,215,COVID-19,Routine Checkup,2025-11-23
+2986,81,Flu,Routine Checkup,2025-07-04
+2987,394,Hypertension,Therapy,2025-12-31
+2988,558,Hypertension,Medication,2025-06-22
+2989,46,Hypertension,Routine Checkup,2026-01-08
+2990,363,Diabetes,Surgery,2025-12-02
+2991,139,Hypertension,Routine Checkup,2026-05-10
+2992,287,Diabetes,Therapy,2025-12-29
+2993,124,Asthma,Medication,2026-01-26
+2994,881,Heart Disease,Routine Checkup,2025-08-28
+2995,98,Hypertension,Routine Checkup,2026-03-02
+2996,583,Diabetes,Routine Checkup,2026-02-12
+2997,240,Flu,Medication,2026-01-07
+2998,741,Heart Disease,Surgery,2026-04-06
+2999,742,Diabetes,Routine Checkup,2026-02-18
+3000,290,Diabetes,Surgery,2025-10-12

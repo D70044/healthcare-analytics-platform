@@ -1,0 +1,13 @@
+Patient Events
+      ↓
+Kafka Producer
+      ↓
+Kafka Topic
+      ↓
+Kafka Consumer
+      ↓
+PySpark Processing
+      ↓
+PostgreSQL
+      ↓
+Power BI
